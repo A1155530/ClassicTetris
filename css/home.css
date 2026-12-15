@@ -463,3 +463,75 @@
     }
 
 }
+
+/* ========================================
+   QUICK FACTS
+======================================== */
+
+.quick-facts {
+    padding: 80px 8%;
+    background-color: #1B263B;
+    text-align: center;
+}
+
+.section-title h2 {
+    color: #38BDF8;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #B8C0CC;
+    margin-bottom: 40px;
+}
+
+.facts-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.fact-card {
+    background-color: #101522;
+    border: 1px solid #26344D;
+    border-radius: 12px;
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.fact-card:hover {
+    transform: translateY(-8px);
+    border-color: #38BDF8;
+}
+
+.fact-card h3 {
+    color: #A78BFA;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.fact-card p {
+    color: #38BDF8;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.fact-card span {
+    color: #B8C0CC;
+    font-size: 14px;
+}
+
+
+/* QUICK FACTS RWD */
+
+@media (max-width: 767px) {
+    .quick-facts {
+        padding: 60px 20px;
+    }
+
+    .facts-container {
+        grid-template-columns: 1fr;
+    }
+}
