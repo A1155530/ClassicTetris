@@ -430,3 +430,36 @@
 .explore-card .card-link:hover {
     color: #A78BFA;
 }
+
+/* Explore RWD */
+
+/* 手機與平板 */
+@media (max-width: 767px) {
+
+    .explore {
+        padding: 60px 5%;
+    }
+
+    .explore-title {
+        margin-bottom: 35px;
+    }
+
+    .explore-title h2 {
+        font-size: 28px;
+    }
+
+    .explore-card {
+        min-height: auto;
+        margin-bottom: 20px;
+    }
+
+}
+
+/* 電腦 */
+@media (min-width: 768px) {
+
+    .explore-card {
+        height: 100%;
+    }
+
+}
