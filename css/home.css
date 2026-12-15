@@ -624,6 +624,12 @@
         font-size: 16px;
     }
 
+   /* 調整第一張輪播圖片 */
+#tetrisCarousel .carousel-item:first-child img {
+    width: 75%;
+    margin: 0 auto;
+}
+
     #tetrisCarousel .carousel-caption p {
         font-size: 12px;
     }
