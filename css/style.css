@@ -1,6 +1,6 @@
-/* =================================
+/* ========================================
    全站基本設定
-================================= */
+======================================== */
 
 * {
     box-sizing: border-box;
@@ -15,9 +15,9 @@ body {
 }
 
 
-/* =================================
+/* ========================================
    HEADER / NAVBAR
-================================= */
+======================================== */
 
 header {
     width: 100%;
@@ -30,6 +30,7 @@ header .navbar {
     padding: 10px 0;
 }
 
+/* Navbar 整體排列 */
 header .navbar .container-fluid {
     width: 100%;
     max-width: none;
@@ -37,31 +38,30 @@ header .navbar .container-fluid {
     padding: 0;
 
     display: flex;
-    justify-content: space-between;
     align-items: center;
+    justify-content: space-between;
 }
 
-
-/* Logo */
-
+/* 左側 Logo */
 header .navbar-brand {
     margin: 0;
     padding: 0;
 
     font-size: 24px;
     font-weight: bold;
-    color: #38BDF8 !important;
     letter-spacing: 1px;
+
+    color: #38BDF8 !important;
 }
 
-
-/* 導覽選單 */
-
+/* 右側導覽列區域 */
 header .navbar-collapse {
-    flex-grow: 0;
-    margin-left: auto;
+    flex-grow: 1;
+    display: flex;
+    justify-content: flex-end;
 }
 
+/* 導覽列項目 */
 header .navbar-nav {
     display: flex;
     flex-direction: row;
@@ -69,6 +69,7 @@ header .navbar-nav {
     gap: 15px;
 }
 
+/* 導覽列文字 */
 header .navbar-nav .nav-link {
     color: #F5F5F5;
     font-size: 14px;
@@ -76,13 +77,12 @@ header .navbar-nav .nav-link {
     transition: 0.3s;
 }
 
+/* 滑鼠移過效果 */
 header .navbar-nav .nav-link:hover {
     color: #38BDF8;
 }
 
-
-/* 手機版選單按鈕 */
-
+/* 手機版漢堡選單按鈕 */
 header .navbar-toggler {
     border-color: #38BDF8;
 }
@@ -92,9 +92,9 @@ header .navbar-toggler:focus {
 }
 
 
-/* =================================
+/* ========================================
    FOOTER
-================================= */
+======================================== */
 
 footer {
     background-color: #101522;
@@ -114,11 +114,9 @@ footer a:hover {
 }
 
 
-/* =================================
-   NAVBAR RWD
-================================= */
-
-/* 平板與手機 */
+/* ========================================
+   RWD：平板與手機版
+======================================== */
 
 @media (max-width: 991px) {
 
@@ -126,16 +124,19 @@ footer a:hover {
         padding: 10px 20px;
     }
 
+    /* Logo 與漢堡按鈕維持同一列 */
     header .navbar .container-fluid {
         flex-wrap: wrap;
     }
 
+    /* 展開選單後佔滿整列 */
     header .navbar-collapse {
-        width: 100%;
+        flex-basis: 100%;
         flex-grow: 1;
-        margin-left: 0;
+        justify-content: flex-start;
     }
 
+    /* 導覽項目改為直向排列 */
     header .navbar-nav {
         flex-direction: column;
         align-items: flex-start;
@@ -146,11 +147,12 @@ footer a:hover {
     header .navbar-nav .nav-link {
         padding: 10px 0;
     }
-
 }
 
 
-/* 小型手機 */
+/* ========================================
+   RWD：小型手機
+======================================== */
 
 @media (max-width: 576px) {
 
@@ -165,5 +167,4 @@ footer a:hover {
     footer {
         padding: 25px 15px;
     }
-
 }
