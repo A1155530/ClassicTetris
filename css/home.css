@@ -543,7 +543,7 @@
 
 .featured-moments {
     padding: 80px 8%;
-    background-color: #101522;
+    background-color: #1B263B;
 }
 
 .featured-title {
@@ -565,17 +565,18 @@
 /* 輪播區域 */
 
 #tetrisCarousel {
-    max-width: 800px;
     width: 90%;
-    margin: auto;
-    border: 2px solid #263F60;
+    max-width: 850px;
+    margin: 0 auto;
+    border: 2px solid #38BDF8;
     border-radius: 10px;
     overflow: hidden;
 }
 
 #tetrisCarousel .carousel-item img {
+    display: block;
     width: 100%;
-    height: 350px;
+    height: 400px;
     object-fit: contain;
     background-color: #101522;
 }
@@ -624,12 +625,6 @@
     #tetrisCarousel .carousel-caption h3 {
         font-size: 16px;
     }
-
-   /* 調整第一張輪播圖片 */
-#tetrisCarousel .carousel-item:first-child img {
-    width: 75%;
-    margin: 0 auto;
-}
 
     #tetrisCarousel .carousel-caption p {
         font-size: 12px;
