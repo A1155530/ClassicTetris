@@ -470,8 +470,16 @@
 
 .quick-facts {
     padding: 80px 8%;
-    background-color: #ff00ff !important;
+    background-color: #292044;
     text-align: center;
+}
+
+.fact-card {
+    background-color: #15172A;
+    border: 1px solid #46366B;
+    border-radius: 12px;
+    padding: 35px 20px;
+    transition: 0.3s;
 }
 
 .section-title h2 {
@@ -490,14 +498,6 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 25px;
-}
-
-.fact-card {
-    background-color: #292044;
-    border: 1px solid #26344D;
-    border-radius: 12px;
-    padding: 35px 20px;
-    transition: 0.3s;
 }
 
 .fact-card:hover {
