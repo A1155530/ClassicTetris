@@ -470,14 +470,14 @@
 
 .quick-facts {
     padding: 80px 8%;
-    background-color: #31235a;
+    background-color: #172B46;
     text-align: center;
-    border-top: 1px solid #46366B;
+    border-top: 1px solid #263F60;
 }
 
 .fact-card {
-    background-color: #15172A;
-    border: 1px solid #46366B;
+    background-color: #101522;
+    border: 1px solid #263F60;
     border-radius: 12px;
     padding: 35px 20px;
     transition: 0.3s;
