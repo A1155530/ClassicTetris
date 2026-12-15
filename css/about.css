@@ -1,0 +1,293 @@
+/* About Hero */
+.about-hero {
+    text-align: center;
+    padding: 100px 20px 70px;
+    background: #101522;
+}
+
+.about-label {
+    color: #A78BFA;
+    font-size: 13px;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.about-hero h1 {
+    color: #F5F5F5;
+    font-size: 56px;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.about-hero h2 {
+    color: #38BDF8;
+    font-size: 22px;
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+.about-hero p:last-child {
+    color: #B8C0CC;
+    font-size: 16px;
+}
+
+/* Team Section */
+.team-section {
+    text-align: center;
+    padding: 60px 20px 100px;
+    background: #1B263B;
+}
+
+.section-title {
+    color: #38BDF8;
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: #B8C0CC;
+    margin-bottom: 50px;
+}
+
+.team-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 50px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Team Cards */
+.team-card {
+    flex: 1;
+    max-width: 350px;
+    padding: 35px 25px;
+    background: #101522;
+    border: 1px solid #26344D;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.team-card:hover {
+    transform: translateY(-8px);
+}
+
+/* Member Accent Colors */
+.member-one:hover {
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.2);
+}
+
+.member-two:hover {
+    box-shadow: 0 0 20px rgba(167, 139, 250, 0.2);
+}
+
+/* Circular Avatar */
+.avatar-button {
+    display: inline-block;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    cursor: pointer;
+}
+
+.member-avatar {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    background: #1B263B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.member-avatar span {
+    color: #B8C0CC;
+    font-size: 18px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Avatar Hover Effects */
+.member-one .member-avatar {
+    border: 3px solid #38BDF8;
+}
+
+.member-one .avatar-button:hover .member-avatar {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #38BDF8,
+                0 0 30px rgba(56, 189, 248, 0.5);
+}
+
+.member-two .member-avatar {
+    border: 3px solid #A78BFA;
+}
+
+.member-two .avatar-button:hover .member-avatar {
+    transform: scale(1.08);
+    box-shadow: 0 0 15px #A78BFA,
+                0 0 30px rgba(167, 139, 250, 0.5);
+}
+
+/* Member Information */
+.team-card h3 {
+    color: #F5F5F5;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 8px;
+}
+
+.member-role {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.member-one .member-role {
+    color: #38BDF8;
+}
+
+.member-two .member-role {
+    color: #A78BFA;
+}
+
+.member-department {
+    color: #B8C0CC;
+    font-size: 14px;
+}
+
+/* Profile Button */
+.profile-button {
+    margin-top: 15px;
+    padding: 10px 22px;
+    background: transparent;
+    border: 1px solid #38BDF8;
+    border-radius: 5px;
+    color: #38BDF8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.member-two .profile-button {
+    border-color: #A78BFA;
+    color: #A78BFA;
+}
+
+.member-one .profile-button:hover {
+    background: #38BDF8;
+    color: #101522;
+}
+
+.member-two .profile-button:hover {
+    background: #A78BFA;
+    color: #101522;
+}
+
+/* Bootstrap Modal */
+.profile-modal {
+    background: #1B263B;
+    color: #F5F5F5;
+    border: 1px solid #26344D;
+    border-radius: 12px;
+}
+
+.cyan-modal {
+    border-top: 4px solid #38BDF8;
+}
+
+.purple-modal {
+    border-top: 4px solid #A78BFA;
+}
+
+.profile-modal .modal-header {
+    border-bottom: 1px solid #26344D;
+}
+
+.profile-modal .modal-title {
+    font-weight: bold;
+}
+
+.cyan-modal .modal-title {
+    color: #38BDF8;
+}
+
+.purple-modal .modal-title {
+    color: #A78BFA;
+}
+
+.profile-modal .modal-body {
+    padding: 25px;
+    line-height: 1.8;
+}
+
+.profile-modal .modal-body p {
+    color: #B8C0CC;
+}
+
+.profile-modal .modal-body strong {
+    color: #F5F5F5;
+}
+
+.profile-intro {
+    margin-top: 25px;
+    padding: 18px;
+    background: #101522;
+    border-radius: 8px;
+}
+
+.profile-intro h4 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.cyan-modal .profile-intro h4 {
+    color: #38BDF8;
+}
+
+.purple-modal .profile-intro h4 {
+    color: #A78BFA;
+}
+
+.profile-intro p {
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 70px 20px 50px;
+    }
+
+    .about-hero h1 {
+        font-size: 40px;
+    }
+
+    .about-hero h2 {
+        font-size: 18px;
+        letter-spacing: 3px;
+    }
+
+    .team-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+    }
+
+    .team-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .member-avatar {
+        width: 150px;
+        height: 150px;
+    }
+}
