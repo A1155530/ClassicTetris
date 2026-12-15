@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Tetris | About Us</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+    >
+
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- About CSS -->
+    <link rel="stylesheet" href="css/about.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">CLASSIC TETRIS</div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="history.html">History</a></li>
+                <li><a href="gameplay.html">Gameplay</a></li>
+                <li><a href="techniques.html">Techniques</a></li>
+                <li><a href="competition.html">Competition</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About Hero -->
+    <section class="about-hero">
+        <p class="about-label">THE PEOPLE BEHIND THE PROJECT</p>
+        <h1>WHO WE ARE</h1>
+        <h2>MEET THE CREATORS</h2>
+        <p>Two students. One project. A shared passion for Classic Tetris.</p>
+    </section>
+
+    <!-- Team Section -->
+    <main class="team-section">
+        <h2 class="section-title">Meet Our Team</h2>
+        <p class="section-description">
+            Get to know the creators behind Classic Tetris — Beyond the Blocks.
+        </p>
+
+        <div class="team-container">
+
+            <!-- Member 1 -->
+            <div class="team-card member-one">
+                <button
+                    type="button"
+                    class="avatar-button"
+                    data-bs-toggle="modal"
+                    data-bs-target="#memberOneModal"
+                    aria-label="查看劉品妤的個人介紹"
+                >
+                    <div class="member-avatar">
+                        <span>PHOTO</span>
+                    </div>
+                </button>
+
+                <h3>劉品妤</h3>
+                <p class="member-role">TEAM MEMBER 01</p>
+                <p class="member-department">資訊工程學系</p>
+                <button
+                    class="profile-button"
+                    type="button"
+                    data-bs-toggle="modal"
+                    data-bs-target="#memberOneModal"
+                >
+                    VIEW PROFILE
+                </button>
+            </div>
+
+            <!-- Member 2 -->
+            <div class="team-card member-two">
+                <button
+                    type="button"
+                    class="avatar-button"
+                    data-bs-toggle="modal"
+                    data-bs-target="#memberTwoModal"
+                    aria-label="查看紀俞暄的個人介紹"
+                >
+                    <div class="member-avatar">
+                        <span>PHOTO</span>
+                    </div>
+                </button>
+
+                <h3>紀俞暄</h3>
+                <p class="member-role">TEAM MEMBER 02</p>
+                <p class="member-department">資訊工程學系</p>
+                <button
+                    class="profile-button"
+                    type="button"
+                    data-bs-toggle="modal"
+                    data-bs-target="#memberTwoModal"
+                >
+                    VIEW PROFILE
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Member 1 Modal -->
+    <div
+        class="modal fade"
+        id="memberOneModal"
+        tabindex="-1"
+        aria-labelledby="memberOneTitle"
+        aria-hidden="true"
+    >
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content profile-modal cyan-modal">
+
+                <div class="modal-header">
+                    <h2 class="modal-title" id="memberOneTitle">劉品妤</h2>
+                    <button
+                        type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                    ></button>
+                </div>
+
+                <div class="modal-body">
+                    <p><strong>Student ID：</strong>A115****</p>
+                    <p><strong>Department：</strong>資訊工程學系</p>
+                    <p><strong>Responsibilities：</strong>蒐集資料、製作網頁</p>
+                    <div class="profile-intro">
+                        <h4>Introduction</h4>
+                        <p>就讀於高雄大學，負責本專題的資料蒐集與網頁製作。</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Member 2 Modal -->
+    <div
+        class="modal fade"
+        id="memberTwoModal"
+        tabindex="-1"
+        aria-labelledby="memberTwoTitle"
+        aria-hidden="true"
+    >
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content profile-modal purple-modal">
+
+                <div class="modal-header">
+                    <h2 class="modal-title" id="memberTwoTitle">紀俞暄</h2>
+                    <button
+                        type="button"
+                        class="btn-close btn-close-white"
+                        data-bs-dismiss="modal"
+                        aria-label="Close"
+                    ></button>
+                </div>
+
+                <div class="modal-body">
+                    <p><strong>Student ID：</strong>A115****</p>
+                    <p><strong>Department：</strong>資訊工程學系</p>
+                    <p><strong>Responsibilities：</strong>架構設計、製作網頁</p>
+                    <div class="profile-intro">
+                        <h4>Introduction</h4>
+                        <p>就讀於高雄大學，負責本專題的架構設計與網頁製作。</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>CLASSIC TETRIS — BEYOND THE BLOCKS</p>
+        <a href="about.html">About Us</a>
+        <p>© 2026 Classic Tetris Project</p>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
