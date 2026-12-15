@@ -1,5 +1,6 @@
-```css
-/* ===== 全站基本設定 ===== */
+/* =================================
+   全站基本設定
+================================= */
 
 * {
     box-sizing: border-box;
@@ -14,9 +15,12 @@ body {
 }
 
 
-/* ===== 導覽列 ===== */
+/* =================================
+   HEADER / NAVBAR
+================================= */
 
 header {
+    width: 100%;
     background-color: #1B263B;
     padding: 10px 40px;
 }
@@ -27,29 +31,40 @@ header .navbar {
 }
 
 header .navbar .container-fluid {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 0;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
 }
 
+
 /* Logo */
 
-header .logo {
+header .navbar-brand {
+    margin: 0;
+    padding: 0;
+
     font-size: 24px;
     font-weight: bold;
     color: #38BDF8 !important;
     letter-spacing: 1px;
-    margin-right: 0;
 }
+
 
 /* 導覽選單 */
 
 header .navbar-collapse {
     flex-grow: 0;
+    margin-left: auto;
 }
 
 header .navbar-nav {
     display: flex;
+    flex-direction: row;
     align-items: center;
     gap: 15px;
 }
@@ -65,7 +80,8 @@ header .navbar-nav .nav-link:hover {
     color: #38BDF8;
 }
 
-/* 手機版按鈕 */
+
+/* 手機版選單按鈕 */
 
 header .navbar-toggler {
     border-color: #38BDF8;
@@ -76,7 +92,9 @@ header .navbar-toggler:focus {
 }
 
 
-/* ===== Footer ===== */
+/* =================================
+   FOOTER
+================================= */
 
 footer {
     background-color: #101522;
@@ -91,8 +109,16 @@ footer a {
     text-decoration: none;
 }
 
+footer a:hover {
+    color: #A78BFA;
+}
 
-/* ===== Navbar RWD ===== */
+
+/* =================================
+   NAVBAR RWD
+================================= */
+
+/* 平板與手機 */
 
 @media (max-width: 991px) {
 
@@ -100,11 +126,18 @@ footer a {
         padding: 10px 20px;
     }
 
+    header .navbar .container-fluid {
+        flex-wrap: wrap;
+    }
+
     header .navbar-collapse {
         width: 100%;
+        flex-grow: 1;
+        margin-left: 0;
     }
 
     header .navbar-nav {
+        flex-direction: column;
         align-items: flex-start;
         gap: 0;
         padding-top: 15px;
@@ -115,4 +148,22 @@ footer a {
     }
 
 }
-```
+
+
+/* 小型手機 */
+
+@media (max-width: 576px) {
+
+    header {
+        padding: 10px 15px;
+    }
+
+    header .navbar-brand {
+        font-size: 20px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+
+}
