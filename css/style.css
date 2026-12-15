@@ -1,0 +1,72 @@
+/* ===== 全站基本設定 ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #101522;
+    color: #F5F5F5;
+    font-family: Arial, sans-serif;
+}
+
+
+/* ===== 導覽列 ===== */
+
+header {
+    background-color: #1B263B;
+    padding: 20px 50px;
+    overflow: hidden;
+}
+
+.logo {
+    float: left;
+    font-size: 24px;
+    font-weight: bold;
+    color: #38BDF8;
+}
+
+nav {
+    float: right;
+    margin-top: 5px;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+nav li {
+    display: inline-block;
+    margin-left: 20px;
+}
+
+nav a {
+    color: #F5F5F5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #38BDF8;
+}
+
+
+/* ===== Footer ===== */
+
+footer {
+    background-color: #101522;
+    text-align: center;
+    padding: 30px;
+    color: #B8C0CC;
+    border-top: 1px solid #26344D;
+}
+
+footer a {
+    color: #38BDF8;
+    text-decoration: none;
+}

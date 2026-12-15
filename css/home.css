@@ -1,0 +1,366 @@
+/* =================================
+   HERO SECTION
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 150px 20px;
+    background-color: #101522;
+}
+
+.hero h1 {
+    font-size: 64px;
+    margin-bottom: 10px;
+    color: #FFFFFF;
+}
+
+.hero h2 {
+    font-size: 24px;
+    letter-spacing: 5px;
+    color: #38BDF8;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #B8C0CC;
+    margin-bottom: 35px;
+}
+
+.hero a {
+    display: inline-block;
+    padding: 14px 30px;
+    background-color: #38BDF8;
+    color: #101522;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.hero a:hover {
+    background-color: #A78BFA;
+}
+
+
+/* =================================
+   TETROMINOES
+================================= */
+
+.tetrominoes {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    max-width: 850px;
+    margin: 0 auto 50px;
+}
+
+.piece {
+    display: grid;
+    grid-template-columns: repeat(4, 18px);
+    grid-template-rows: repeat(4, 18px);
+    gap: 3px;
+}
+
+.piece span {
+    width: 18px;
+    height: 18px;
+    border: 2px solid rgba(255,255,255,0.25);
+    border-radius: 2px;
+}
+
+
+/* I 型 */
+
+.piece-i span {
+    background-color: #38BDF8;
+}
+
+.piece-i span:nth-child(1) { grid-area: 2 / 1; }
+.piece-i span:nth-child(2) { grid-area: 2 / 2; }
+.piece-i span:nth-child(3) { grid-area: 2 / 3; }
+.piece-i span:nth-child(4) { grid-area: 2 / 4; }
+
+
+/* O 型 */
+
+.piece-o span {
+    background-color: #FACC15;
+}
+
+.piece-o span:nth-child(1) { grid-area: 2 / 2; }
+.piece-o span:nth-child(2) { grid-area: 2 / 3; }
+.piece-o span:nth-child(3) { grid-area: 3 / 2; }
+.piece-o span:nth-child(4) { grid-area: 3 / 3; }
+
+
+/* T 型 */
+
+.piece-t span {
+    background-color: #A78BFA;
+}
+
+.piece-t span:nth-child(1) { grid-area: 1 / 1; }
+.piece-t span:nth-child(2) { grid-area: 1 / 2; }
+.piece-t span:nth-child(3) { grid-area: 1 / 3; }
+.piece-t span:nth-child(4) { grid-area: 2 / 2; }
+
+
+/* S 型 */
+
+.piece-s span {
+    background-color: #4ADE80;
+}
+
+.piece-s span:nth-child(1) { grid-area: 1 / 2; }
+.piece-s span:nth-child(2) { grid-area: 1 / 3; }
+.piece-s span:nth-child(3) { grid-area: 2 / 1; }
+.piece-s span:nth-child(4) { grid-area: 2 / 2; }
+
+
+/* Z 型 */
+
+.piece-z span {
+    background-color: #F87171;
+}
+
+.piece-z span:nth-child(1) { grid-area: 1 / 1; }
+.piece-z span:nth-child(2) { grid-area: 1 / 2; }
+.piece-z span:nth-child(3) { grid-area: 2 / 2; }
+.piece-z span:nth-child(4) { grid-area: 2 / 3; }
+
+
+/* J 型 */
+
+.piece-j span {
+    background-color: #60A5FA;
+}
+
+.piece-j span:nth-child(1) { grid-area: 1 / 1; }
+.piece-j span:nth-child(2) { grid-area: 2 / 1; }
+.piece-j span:nth-child(3) { grid-area: 2 / 2; }
+.piece-j span:nth-child(4) { grid-area: 2 / 3; }
+
+
+/* L 型 */
+
+.piece-l span {
+    background-color: #FB923C;
+}
+
+.piece-l span:nth-child(1) { grid-area: 1 / 3; }
+.piece-l span:nth-child(2) { grid-area: 2 / 1; }
+.piece-l span:nth-child(3) { grid-area: 2 / 2; }
+.piece-l span:nth-child(4) { grid-area: 2 / 3; }
+
+
+/* =================================
+   FLOAT ANIMATION
+================================= */
+
+.piece-wrapper {
+    animation: float 3s ease-in-out infinite;
+    cursor: pointer;
+}
+
+.piece-wrapper:nth-child(2) {
+    animation-delay: 0.3s;
+}
+
+.piece-wrapper:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+.piece-wrapper:nth-child(4) {
+    animation-delay: 0.9s;
+}
+
+.piece-wrapper:nth-child(5) {
+    animation-delay: 1.2s;
+}
+
+.piece-wrapper:nth-child(6) {
+    animation-delay: 1.5s;
+}
+
+.piece-wrapper:nth-child(7) {
+    animation-delay: 1.8s;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+
+/* =================================
+   ROTATION
+================================= */
+
+.piece {
+    transition: transform 0.35s ease;
+}
+
+.piece-wrapper:hover .piece span {
+    filter: brightness(1.3);
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+.piece-wrapper:focus-visible {
+    outline: 2px solid #38BDF8;
+    outline-offset: 8px;
+}
+
+
+/* =================================
+   INTRO SECTION
+================================= */
+
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+
+    padding: 100px 12%;
+    background-color: #1B263B;
+}
+
+.intro-content {
+    flex: 1;
+}
+
+.intro-content h2 {
+    font-size: 32px;
+    color: #38BDF8;
+}
+
+.intro-subtitle {
+    color: #A78BFA;
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.intro-content p {
+    line-height: 1.8;
+    color: #B8C0CC;
+}
+
+.intro-content a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #38BDF8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.intro-content a:hover {
+    color: #A78BFA;
+}
+
+
+/* 圖片佔位區 */
+
+.intro-image {
+    flex: 1;
+    min-height: 280px;
+
+    background-color: #101522;
+    border: 2px solid #38BDF8;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.intro-image p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38BDF8;
+}
+
+.intro-image span {
+    color: #B8C0CC;
+    font-size: 14px;
+}
+
+
+/* =================================
+   EXPLORE THE WORLD
+================================= */
+
+.explore {
+    padding: 100px 8%;
+    background-color: #101522;
+}
+
+.explore-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.explore-title h2 {
+    font-size: 36px;
+    color: #38BDF8;
+    font-weight: bold;
+}
+
+.explore-title p {
+    color: #B8C0CC;
+    margin-top: 15px;
+}
+
+
+/* 卡片 */
+
+.explore-card {
+    background-color: #1B263B;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    min-height: 260px;
+    transition: 0.3s;
+}
+
+.explore-card:hover {
+    transform: translateY(-8px);
+    border-color: #38BDF8;
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.2);
+}
+
+
+/* 卡片標題 */
+
+.explore-card .card-title {
+    color: #38BDF8;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+
+/* 卡片文字 */
+
+.explore-card .card-text {
+    color: #B8C0CC;
+    line-height: 1.8;
+}
+
+
+/* 卡片連結 */
+
+.explore-card .card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #38BDF8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.explore-card .card-link:hover {
+    color: #A78BFA;
+}
