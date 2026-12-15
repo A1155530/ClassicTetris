@@ -1,3 +1,4 @@
+```css
 /* ===== 全站基本設定 ===== */
 
 * {
@@ -17,42 +18,62 @@ body {
 
 header {
     background-color: #1B263B;
-    padding: 5px 40px;
+    padding: 10px 40px;
+}
+
+header .navbar {
+    width: 100%;
+    padding: 10px 0;
+}
+
+header .navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 /* Logo */
 
-.logo {
+header .logo {
     font-size: 24px;
     font-weight: bold;
     color: #38BDF8 !important;
     letter-spacing: 1px;
+    margin-right: 0;
 }
 
-/* 導覽文字 */
+/* 導覽選單 */
 
-.navbar-nav .nav-link {
+header .navbar-collapse {
+    flex-grow: 0;
+}
+
+header .navbar-nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+header .navbar-nav .nav-link {
     color: #F5F5F5;
     font-size: 14px;
     font-weight: bold;
-    margin-left: 15px;
     transition: 0.3s;
 }
 
-.navbar-nav .nav-link:hover {
+header .navbar-nav .nav-link:hover {
     color: #38BDF8;
 }
 
-/* 手機版選單按鈕 */
+/* 手機版按鈕 */
 
-.navbar-toggler {
+header .navbar-toggler {
     border-color: #38BDF8;
 }
 
-.navbar-toggler:focus {
+header .navbar-toggler:focus {
     box-shadow: 0 0 0 0.2rem rgba(56, 189, 248, 0.3);
 }
-
 
 
 /* ===== Footer ===== */
@@ -70,26 +91,28 @@ footer a {
     text-decoration: none;
 }
 
-/* 修正 Navbar 左右排列 */
 
-header .navbar {
-    width: 100%;
-}
+/* ===== Navbar RWD ===== */
 
-header .navbar .container-fluid {
-    display: flex;
-    justify-content: space-between;
-    padding: 0;
-}
+@media (max-width: 991px) {
 
-header .navbar-brand {
-    margin-right: auto;
-}
+    header {
+        padding: 10px 20px;
+    }
 
-header .navbar-collapse {
-    flex-grow: 0;
-}
+    header .navbar-collapse {
+        width: 100%;
+    }
 
-header .navbar-nav {
-    margin-left: auto;
+    header .navbar-nav {
+        align-items: flex-start;
+        gap: 0;
+        padding-top: 15px;
+    }
+
+    header .navbar-nav .nav-link {
+        padding: 10px 0;
+    }
+
 }
+```
