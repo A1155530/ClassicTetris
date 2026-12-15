@@ -364,3 +364,69 @@
 .explore-card .card-link:hover {
     color: #A78BFA;
 }
+
+/* Explore 區塊 */
+.explore {
+    padding: 100px 8%;
+    background-color: #101522;
+}
+
+/* Explore 標題 */
+.explore-title {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.explore-title h2 {
+    font-size: 36px;
+    color: #38BDF8;
+    font-weight: bold;
+}
+
+.explore-title p {
+    color: #B8C0CC;
+    margin-top: 15px;
+}
+
+/* Explore 卡片 */
+.explore-card {
+    background-color: #1B263B;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    min-height: 260px;
+    transition: 0.3s;
+}
+
+/* 滑鼠移到卡片時 */
+.explore-card:hover {
+    transform: translateY(-8px);
+    border-color: #38BDF8;
+    box-shadow: 0 5px 20px rgba(56, 189, 248, 0.2);
+}
+
+/* 卡片標題 */
+.explore-card .card-title {
+    color: #38BDF8;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+/* 卡片文字 */
+.explore-card .card-text {
+    color: #B8C0CC;
+    line-height: 1.8;
+}
+
+/* 卡片連結 */
+.explore-card .card-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #38BDF8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.explore-card .card-link:hover {
+    color: #A78BFA;
+}
