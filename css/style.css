@@ -69,3 +69,27 @@ footer a {
     color: #38BDF8;
     text-decoration: none;
 }
+
+/* 修正 Navbar 左右排列 */
+
+header .navbar {
+    width: 100%;
+}
+
+header .navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+}
+
+header .navbar-brand {
+    margin-right: auto;
+}
+
+header .navbar-collapse {
+    flex-grow: 0;
+}
+
+header .navbar-nav {
+    margin-left: auto;
+}
