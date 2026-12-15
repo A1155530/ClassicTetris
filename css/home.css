@@ -470,8 +470,9 @@
 
 .quick-facts {
     padding: 80px 8%;
-    background-color: #211D3A;
+    background-color: #292044;
     text-align: center;
+    border-top: 1px solid #46366B;
 }
 
 .section-title h2 {
