@@ -326,6 +326,9 @@
     border-color: #38BDF8;
     box-shadow: 0 5px 20px rgba(56, 189, 248, 0.2);
 }
+.explore-card {
+    height: 100%;
+}
 
 
 /* 卡片標題 */
