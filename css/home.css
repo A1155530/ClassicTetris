@@ -452,6 +452,10 @@
         padding: 60px 5%;
     }
 
+   .explore .row {
+       row-gap: 20px;
+   }
+
     .explore-title {
         margin-bottom: 35px;
     }
