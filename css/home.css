@@ -637,4 +637,59 @@
 
 .cta {
     background-color: #1B263B;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+/* 主標題 */
+.cta h2 {
+    color: #38BDF8;
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* 說明文字 */
+.cta p {
+    color: #B8C0CC;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* CTA 按鈕 */
+.cta a {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 14px 32px;
+
+    background-color: #38BDF8;
+    color: #101522;
+
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 6px;
+
+    transition: 0.3s;
+}
+
+/* 滑鼠移過效果 */
+.cta a:hover {
+    background-color: #A78BFA;
+    transform: translateY(-3px);
+}
+
+/* 手機版 */
+@media (max-width: 767px) {
+    .cta {
+        padding: 65px 20px;
+    }
+
+    .cta h2 {
+        font-size: 28px;
+    }
+
+    .cta p {
+        font-size: 16px;
+    }
 }
