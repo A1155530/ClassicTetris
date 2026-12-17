@@ -289,7 +289,7 @@
 
 .explore {
     padding: 100px 8%;
-    background-color: #172B46;
+    background-color: #101522;
 }
 
 /* 標題 */
@@ -470,13 +470,13 @@
 
 .quick-facts {
     padding: 80px 8%;
-    background-color: #172B46;
+    background-color: #101522;
     text-align: center;
     border-top: 1px solid #263F60;
 }
 
 .fact-card {
-    background-color: #101522;
+    background-color: #1B263B;
     border: 1px solid #263F60;
     border-radius: 12px;
     padding: 35px 20px;
@@ -629,4 +629,12 @@
     #tetrisCarousel .carousel-caption p {
         font-size: 12px;
     }
+}
+
+/* ========================================
+   CALL TO ACTION
+======================================== */
+
+.cta {
+    background-color: #1B263B;
 }
