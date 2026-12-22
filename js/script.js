@@ -1,4 +1,4 @@
-// 找到所有可以旋轉的方塊
+// 找到所有方塊
 const pieces = document.querySelectorAll(".piece-wrapper");
 
 pieces.forEach(function(wrapper) {
@@ -6,7 +6,12 @@ pieces.forEach(function(wrapper) {
     const piece = wrapper.querySelector(".piece");
     const blocks = piece.querySelectorAll("span");
 
-    // 記錄方塊原本的位置
+    // O 型方塊不需要旋轉
+    if (piece.classList.contains("piece-o")) {
+        return;
+    }
+
+    // 讀取原本四個小方塊的位置
     let positions = Array.from(blocks).map(function(block) {
 
         const style = window.getComputedStyle(block);
@@ -18,77 +23,47 @@ pieces.forEach(function(wrapper) {
 
     });
 
-    // 設定各種方塊的旋轉中心
-    function getPivot() {
-
-        if (piece.classList.contains("piece-o")) {
-            return null;
-        }
-
-        // I、S、Z：以 4x4 格線中心旋轉
-        if (
-            piece.classList.contains("piece-i") ||
-            piece.classList.contains("piece-s") ||
-            piece.classList.contains("piece-z")
-        ) {
-            return {
-                row: 2.5,
-                col: 2.5
-            };
-        }
-
-        // T：中央方格位於第一列第二欄
-        if (piece.classList.contains("piece-t")) {
-            return {
-                row: 1,
-                col: 2
-            };
-        }
-
-        // J、L：中央方格位於第二列第二欄
-        if (
-            piece.classList.contains("piece-j") ||
-            piece.classList.contains("piece-l")
-        ) {
-            return {
-                row: 2,
-                col: 2
-            };
-        }
-
-        return null;
-    }
-
-    // 順時針旋轉 90 度
+    // 旋轉 90 度
     function rotatePiece() {
 
-        // O 型方塊不旋轉
-        if (piece.classList.contains("piece-o")) {
-            return;
-        }
+        // 找出目前方塊的範圍
+        const minRow = Math.min(...positions.map(p => p.row));
+        const maxRow = Math.max(...positions.map(p => p.row));
+        const minCol = Math.min(...positions.map(p => p.col));
+        const maxCol = Math.max(...positions.map(p => p.col));
 
-        const pivot = getPivot();
+        // 以方塊範圍中心進行順時針旋轉
+        const rotated = positions.map(function(pos) {
 
-        if (!pivot) return;
-
-        // 計算旋轉後的位置
-        positions = positions.map(function(pos) {
-
-            const row = pos.row - pivot.row;
-            const col = pos.col - pivot.col;
+            const row = pos.row - minRow;
+            const col = pos.col - minCol;
 
             return {
-                row: pivot.row + col,
-                col: pivot.col - row
+                row: col,
+                col: maxRow - minRow - row
             };
 
         });
 
-        // 更新每個小方塊的位置
+        // 找出旋轉後的最小座標
+        const newMinRow = Math.min(...rotated.map(p => p.row));
+        const newMinCol = Math.min(...rotated.map(p => p.col));
+
+        // 將方塊重新放回 Grid 範圍
+        positions = rotated.map(function(pos) {
+
+            return {
+                row: pos.row - newMinRow + 1,
+                col: pos.col - newMinCol + 1
+            };
+
+        });
+
+        // 更新畫面
         positions.forEach(function(pos, index) {
 
-            blocks[index].style.gridRow = pos.row;
-            blocks[index].style.gridColumn = pos.col;
+            blocks[index].style.gridRowStart = pos.row;
+            blocks[index].style.gridColumnStart = pos.col;
 
         });
 
