@@ -313,12 +313,12 @@
     content: "";
     position: absolute;
 
-    left: 92px;
+    /* 將時間軸移到年份與卡片之間 */
+    left: 126px;
     top: 12px;
     bottom: 12px;
 
     width: 2px;
-
     background: linear-gradient(#38BDF8, #A78BFA);
 }
 
@@ -326,8 +326,8 @@
     position: relative;
 
     display: grid;
-    grid-template-columns: 95px 1fr;
-    gap: 35px;
+    grid-template-columns: 110px minmax(0, 1fr);
+    gap: 32px;
 
     margin-bottom: 25px;
 }
@@ -336,7 +336,7 @@
     content: "";
     position: absolute;
 
-    left: 85px;
+    left: 118px;
     top: 22px;
 
     width: 16px;
@@ -357,9 +357,11 @@
     font-weight: bold;
 
     text-align: right;
+    white-space: nowrap;
 }
 
 .timeline-card {
+    min-width: 0;
     padding: 20px 25px;
 
     border: 1px solid #334155;
@@ -430,7 +432,7 @@
 
 .platform-panel {
     display: grid;
-    grid-template-columns: 170px 1fr;
+    grid-template-columns: 220px minmax(0, 1fr);
     align-items: start;
     gap: 30px;
 }
@@ -439,6 +441,8 @@
     color: #A78BFA;
     font-size: 28px;
     font-weight: 900;
+    line-height: 1.4;
+    white-space: nowrap;
 }
 
 .platform-panel h3 {
@@ -525,57 +529,61 @@
         margin: 0 auto;
     }
 
-    .timeline::before {
-        left: 7px;
-    }
-
-    .timeline-item {
-        grid-template-columns: 1fr;
-        gap: 8px;
-        padding-left: 28px;
-        margin-bottom: 22px;
-    }
-
-    .timeline-item::before {
-        left: 0;
-        top: 7px;
-    }
-
-    .timeline-year {
-        text-align: left;
-        padding-top: 0;
-        font-size: 19px;
-    }
-
-    .timeline-card {
-        padding: 18px;
-    }
-
-    .platform-tabs {
-        gap: 7px;
-    }
-
-    .platform-tabs .nav-link {
-        padding: 8px 13px;
-        font-size: 14px;
-    }
-
-    .platform-tab-content {
-        padding: 22px 18px;
-    }
-
-    .platform-panel {
-        grid-template-columns: 1fr;
-        gap: 8px;
-    }
-
-    .platform-year {
-        font-size: 23px;
-    }
-
-    .history-ending {
-        padding: 65px 7%;
-    }
+    /* Mobile Timeline */
+   
+   .timeline::before {
+       left: 7px;
+   }
+   
+   .timeline-item {
+       grid-template-columns: 1fr;
+       gap: 8px;
+       padding-left: 28px;
+       margin-bottom: 22px;
+   }
+   
+   .timeline-item::before {
+       left: 0;
+       top: 7px;
+   }
+   
+   .timeline-year {
+       text-align: left;
+       padding-top: 0;
+       font-size: 19px;
+   }
+   
+   .timeline-card {
+       padding: 18px;
+   }
+   
+   /* Mobile Platform */
+   
+   .platform-tabs {
+       gap: 7px;
+   }
+   
+   .platform-tabs .nav-link {
+       padding: 8px 13px;
+       font-size: 14px;
+   }
+   
+   .platform-tab-content {
+       padding: 22px 18px;
+   }
+   
+   .platform-panel {
+       grid-template-columns: 1fr;
+       gap: 12px;
+   }
+   
+   .platform-year {
+       font-size: 23px;
+   }
+   
+   .history-ending {
+       padding: 65px 7%;
+   }
 
 }
 /* =========================
@@ -584,20 +592,20 @@
 
 .references-section {
     padding: 100px 0 80px;
+
     background:
         radial-gradient(
             circle at 10% 20%,
-            rgba(56, 189, 248, 0.07),
+            rgba(56, 189, 248, 0.10),
             transparent 35%
         ),
         radial-gradient(
             circle at 90% 80%,
-            rgba(167, 139, 250, 0.08),
+            rgba(167, 139, 250, 0.12),
             transparent 35%
         ),
-        #101522;
+        #1B263B;
 }
-
 /* Heading */
 
 .references-heading {
