@@ -93,16 +93,11 @@
     cursor: pointer;
 }
 
-.member-avatar {
-    width: 180px;
-    height: 180px;
+.member-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     border-radius: 50%;
-    background: #1B263B;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    overflow: hidden;
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .member-avatar span {
