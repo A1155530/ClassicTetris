@@ -1,29 +1,57 @@
 // 找到所有可以旋轉的方塊
 const pieces = document.querySelectorAll(".piece-wrapper");
 
-// 逐一設定點擊事件
+// 逐一設定旋轉功能
 pieces.forEach(function(wrapper) {
 
-    // 找到裡面的方塊
+    // 找到方塊本體與四個小方塊
     const piece = wrapper.querySelector(".piece");
+    const blocks = piece.querySelectorAll("span");
 
-    // 初始旋轉角度
-    let angle = 0;
+    // 記錄每個小方塊原本的位置
+    let positions = Array.from(blocks).map(function(block) {
 
-    // 旋轉函式
+        const style = window.getComputedStyle(block);
+
+        return {
+            row: parseInt(style.gridRowStart),
+            col: parseInt(style.gridColumnStart)
+        };
+
+    });
+
+    // 旋轉 90 度
     function rotatePiece() {
 
-        // 每次增加 90 度
-        angle += 90;
+        // O 型方塊旋轉後外觀不變
+        if (piece.classList.contains("piece-o")) {
+            return;
+        }
 
-        // 設定旋轉角度
-        piece.style.transform = `rotate(${angle}deg)`;
+        // 計算每個小方塊旋轉後的位置
+        positions = positions.map(function(pos) {
+
+            return {
+                row: pos.col,
+                col: 5 - pos.row
+            };
+
+        });
+
+        // 更新 Grid 位置
+        positions.forEach(function(pos, index) {
+
+            blocks[index].style.gridRow = pos.row;
+            blocks[index].style.gridColumn = pos.col;
+
+        });
+
     }
 
     // 滑鼠點擊
     wrapper.addEventListener("click", rotatePiece);
 
-    // 鍵盤 Enter 或 Space 也可以旋轉
+    // 鍵盤 Enter 或 Space
     wrapper.addEventListener("keydown", function(event) {
 
         if (event.key === "Enter" || event.key === " ") {
