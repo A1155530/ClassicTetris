@@ -84,26 +84,40 @@
 }
 
 /* Avatar Button */
+/* Avatar Button */
 .avatar-button {
     display: inline-block;
+    width: 180px;
+    height: 180px;
     padding: 0;
     border: none;
     border-radius: 50%;
+    overflow: hidden;
     background: transparent;
     cursor: pointer;
+    outline: none;
 }
 
+/* 圓形鍵盤焦點效果 */
+.avatar-button:focus-visible {
+    outline: 3px solid #38BDF8;
+    outline-offset: 5px;
+    border-radius: 50%;
+}
+
+.member-two .avatar-button:focus-visible {
+    outline-color: #A78BFA;
+}
 /* Circular Avatar */
 .member-avatar {
-    width: 180px;
-    height: 180px;
+    width: 100%;
+    height: 100%;
     border-radius: 50%;
     background: #1B263B;
     display: flex;
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    margin: 0 auto;
     box-sizing: border-box;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -298,8 +312,13 @@
         max-width: 350px;
     }
 
-    .member-avatar {
-        width: 150px;
-        height: 150px;
-    }
+    .avatar-button {
+    width: 150px;
+    height: 150px;
+}
+
+.member-avatar {
+    width: 100%;
+    height: 100%;
+}
 }
