@@ -1,61 +1,70 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Classic Tetris | About Us</title>
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
-        rel="stylesheet">
-
-    <!-- Shared CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-
-    <!-- About CSS -->
     <link rel="stylesheet" href="css/about.css">
 </head>
 
 <body>
 
     <!-- Header -->
-<header>
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container-fluid px-0">
-            <!-- Logo -->
-            <a class="navbar-brand logo" href="index.html">CLASSIC TETRIS</a>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-0">
 
-            <!-- 手機版選單按鈕 -->
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <a class="navbar-brand logo" href="index.html">CLASSIC TETRIS</a>
 
-            <!-- 導覽選單 -->
-            <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
-                    <li class="nav-item"><a class="nav-link" href="history.html">HISTORY</a></li>
-                    <li class="nav-item"><a class="nav-link" href="gameplay.html">GAMEPLAY</a></li>
-                    <li class="nav-item"><a class="nav-link" href="techniques.html">TECHNIQUES</a></li>
-                    <li class="nav-item"><a class="nav-link" href="competition.html">COMPETITION</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
-                </ul>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="history.html">HISTORY</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gameplay.html">GAMEPLAY</a></li>
+                        <li class="nav-item"><a class="nav-link" href="techniques.html">TECHNIQUES</a></li>
+                        <li class="nav-item"><a class="nav-link" href="competition.html">COMPETITION</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="about.html">ABOUT</a></li>
+                    </ul>
+                </div>
+
             </div>
-        </div>
-    </nav>
-</header>
+        </nav>
+    </header>
+
 
     <!-- About Hero -->
     <section class="about-hero">
+
         <p class="about-label">THE PEOPLE BEHIND THE PROJECT</p>
+
         <h1>WHO WE ARE</h1>
+
         <h2>MEET THE CREATORS</h2>
+
         <p>Two students. One project. A shared passion for Classic Tetris.</p>
+
     </section>
+
 
     <!-- Team Section -->
     <main class="team-section">
+
         <h2 class="section-title">組員介紹</h2>
+
         <p class="section-description">
             認識《Classic Tetris — Beyond the Blocks》背後的製作團隊
         </p>
@@ -64,60 +73,73 @@
 
             <!-- Member 1 -->
             <div class="team-card member-one">
+
                 <button
                     type="button"
                     class="avatar-button"
                     data-bs-toggle="modal"
                     data-bs-target="#memberOneModal"
-                    aria-label="查看劉品妤的個人介紹"
-                >
+                    aria-label="查看劉品妤的個人介紹">
+
                     <div class="member-avatar">
                         <img src="images/member1.jpg" alt="劉品妤">
                     </div>
+
                 </button>
 
                 <h3>劉品妤</h3>
+
                 <p class="member-role">A1155517</p>
+
                 <p class="member-department">ฅ^•ﻌ•^ฅ</p>
+
                 <button
                     class="profile-button"
                     type="button"
                     data-bs-toggle="modal"
-                    data-bs-target="#memberOneModal"
-                >
+                    data-bs-target="#memberOneModal">
                     詳細介紹
                 </button>
+
             </div>
+
 
             <!-- Member 2 -->
             <div class="team-card member-two">
+
                 <button
                     type="button"
                     class="avatar-button"
                     data-bs-toggle="modal"
                     data-bs-target="#memberTwoModal"
-                    aria-label="查看紀俞暄的個人介紹"
-                >
+                    aria-label="查看紀俞暄的個人介紹">
+
                     <div class="member-avatar">
                         <img src="images/member2.jpg" alt="紀俞暄">
                     </div>
+
                 </button>
 
                 <h3>紀俞暄</h3>
+
                 <p class="member-role">A1155530</p>
+
                 <p class="member-department">ฅ●ω●ฅ</p>
+
                 <button
                     class="profile-button"
                     type="button"
                     data-bs-toggle="modal"
-                    data-bs-target="#memberTwoModal"
-                >
+                    data-bs-target="#memberTwoModal">
                     詳細介紹
                 </button>
+
             </div>
 
         </div>
+
     </main>
+
 
     <!-- Member 1 Modal -->
     <div
@@ -125,34 +147,49 @@
         id="memberOneModal"
         tabindex="-1"
         aria-labelledby="memberOneTitle"
-        aria-hidden="true"
-    >
+        aria-hidden="true">
+
         <div class="modal-dialog modal-dialog-centered">
+
             <div class="modal-content profile-modal cyan-modal">
 
                 <div class="modal-header">
+
                     <h2 class="modal-title" id="memberOneTitle">劉品妤</h2>
+
                     <button
                         type="button"
                         class="btn-close btn-close-white"
                         data-bs-dismiss="modal"
-                        aria-label="Close"
-                    ></button>
+                        aria-label="Close">
+                    </button>
+
                 </div>
 
                 <div class="modal-body">
+
                     <p><strong>學號：</strong>A1155517</p>
+
                     <p><strong>科系：</strong>資訊工程學系</p>
+
                     <p><strong>負責工作：</strong>蒐集資料、製作網頁</p>
+
                     <div class="profile-intro">
+
                         <h4>介紹</h4>
+
                         <p>( ੭ ˙ᗜ˙ )੭來自台中，目前就讀於高雄大學，希望分數可以高一些</p>
+
                     </div>
+
                 </div>
 
             </div>
+
         </div>
+
     </div>
+
 
     <!-- Member 2 Modal -->
     <div
@@ -160,34 +197,49 @@
         id="memberTwoModal"
         tabindex="-1"
         aria-labelledby="memberTwoTitle"
-        aria-hidden="true"
-    >
+        aria-hidden="true">
+
         <div class="modal-dialog modal-dialog-centered">
+
             <div class="modal-content profile-modal purple-modal">
 
                 <div class="modal-header">
+
                     <h2 class="modal-title" id="memberTwoTitle">紀俞暄</h2>
+
                     <button
                         type="button"
                         class="btn-close btn-close-white"
                         data-bs-dismiss="modal"
-                        aria-label="Close"
-                    ></button>
+                        aria-label="Close">
+                    </button>
+
                 </div>
 
                 <div class="modal-body">
+
                     <p><strong>學號：</strong>A1155530</p>
+
                     <p><strong>科系：</strong>資訊工程學系</p>
+
                     <p><strong>負責工作：</strong>架構設計、製作網頁</p>
+
                     <div class="profile-intro">
-                        <h4>Introduction</h4>
-                        <p>來自台中，目前就讀於高雄大學。</p>
+
+                        <h4>介紹</h4>
+
+                        <p>來自台中，目前就讀於高雄大學資訊工程學系。平常喜歡接觸程式設計、玩遊戲，也喜歡研究遊戲背後的設計與運作方式。希望能透過這次專題累積更多網頁設計與實作經驗，也期待未來能做出更多有趣的作品！</p>
+
                     </div>
+
                 </div>
 
             </div>
+
         </div>
+
     </div>
+
 
     <!-- Footer -->
     <footer>
@@ -196,7 +248,7 @@
         <p>© 2026 Classic Tetris Project</p>
     </footer>
 
-    <!-- Bootstrap JavaScript -->
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
