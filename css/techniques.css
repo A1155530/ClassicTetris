@@ -1,0 +1,496 @@
+:root {
+    --tech-bg: #101522;
+    --tech-bg-alt: #1B263B;
+    --tech-panel: #151E30;
+    --tech-cyan: #38BDF8;
+    --tech-purple: #A78BFA;
+    --tech-text: #F4F7FB;
+    --tech-muted: #B8C0CC;
+}
+
+
+/* HERO */
+
+.tech-hero {
+    min-height: 510px;
+    padding: 110px 9%;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(115deg, #101522 0%, #17243A 65%, #101522 100%);
+}
+
+.tech-hero-content {
+    max-width: 760px;
+    position: relative;
+    z-index: 1;
+}
+
+.tech-kicker,
+.tech-section-heading > span,
+.comparison-heading > span,
+.tech-ending > span {
+    color: var(--tech-cyan);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.tech-hero h1 {
+    color: var(--tech-text);
+    font-size: clamp(48px, 8vw, 82px);
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin: 18px 0 12px;
+}
+
+.tech-hero h2 {
+    color: var(--tech-purple);
+    font-size: clamp(21px, 3vw, 30px);
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.tech-hero p {
+    max-width: 650px;
+    color: var(--tech-muted);
+    line-height: 1.9;
+    font-size: 16px;
+}
+
+.tech-button,
+.tech-ending a {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 13px 24px;
+    color: #08111D;
+    background: var(--tech-cyan);
+    text-decoration: none;
+    font-weight: 800;
+    transition: .25s ease;
+}
+
+.tech-button:hover,
+.tech-ending a:hover {
+    background: var(--tech-purple);
+    transform: translateY(-3px);
+}
+
+.tech-hero-mark {
+    position: absolute;
+    right: 10%;
+    bottom: -65px;
+    color: rgba(56, 189, 248, .07);
+    font-size: 330px;
+    line-height: 1;
+    font-weight: 900;
+}
+
+
+/* SECTION COMMON */
+
+.tech-section,
+.strategy-section {
+    padding: 95px 8%;
+    background: var(--tech-bg);
+}
+
+.tech-section-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.tech-section-heading h2 {
+    color: var(--tech-text);
+    font-size: clamp(30px, 4vw, 42px);
+    font-weight: 850;
+    margin: 13px 0 8px;
+}
+
+.tech-section-heading p {
+    color: var(--tech-muted);
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.section-intro {
+    max-width: 850px;
+    margin: 0 auto 42px;
+    color: var(--tech-muted);
+    line-height: 1.9;
+    text-align: center;
+}
+
+
+/* COMPETITIVE TECHNIQUES */
+
+.technique-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.technique-card {
+    overflow: hidden;
+    background: var(--tech-panel);
+    border: 1px solid rgba(184, 192, 204, .13);
+}
+
+.technique-image {
+    height: 245px;
+    position: relative;
+    overflow: hidden;
+    background: #080D17;
+}
+
+.technique-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .4s ease;
+}
+
+.technique-card:hover .technique-image img {
+    transform: scale(1.04);
+}
+
+.image-label {
+    position: absolute;
+    left: 15px;
+    bottom: 14px;
+    padding: 7px 11px;
+    color: white;
+    background: rgba(8, 13, 23, .86);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.technique-copy {
+    padding: 25px 24px 27px;
+}
+
+.technique-number,
+.strategy-number {
+    color: var(--tech-cyan);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.technique-copy h3 {
+    color: var(--tech-text);
+    font-size: 27px;
+    font-weight: 850;
+    margin: 9px 0 5px;
+}
+
+.technique-copy h4 {
+    color: var(--tech-purple);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.technique-copy p {
+    color: var(--tech-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.technique-copy .technique-note {
+    margin: 17px 0 0;
+    padding-top: 13px;
+    border-top: 1px solid rgba(184, 192, 204, .13);
+    color: var(--tech-cyan);
+    font-size: 13px;
+}
+
+
+/* COMPARISON TABLE */
+
+.comparison-block {
+    margin-top: 65px;
+    padding-top: 35px;
+    border-top: 1px solid rgba(184, 192, 204, .16);
+}
+
+.comparison-heading {
+    margin-bottom: 22px;
+}
+
+.comparison-heading h3 {
+    color: var(--tech-text);
+    font-size: 25px;
+    font-weight: 800;
+    margin-top: 9px;
+}
+
+.comparison-table-wrap {
+    overflow-x: auto;
+}
+
+.comparison-table {
+    width: 100%;
+    min-width: 600px;
+    border-collapse: collapse;
+    color: var(--tech-muted);
+}
+
+.comparison-table th,
+.comparison-table td {
+    padding: 17px 20px;
+    text-align: left;
+    border-bottom: 1px solid rgba(184, 192, 204, .13);
+}
+
+.comparison-table thead th {
+    color: var(--tech-cyan);
+    background: var(--tech-bg-alt);
+}
+
+.comparison-table tbody th {
+    color: var(--tech-text);
+}
+
+
+/* GAMEPLAY STRATEGIES */
+
+.strategy-section {
+    background: #0C1220;
+}
+
+.right-well-layout {
+    max-width: 1150px;
+    margin: 45px auto 70px;
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr);
+    gap: 42px;
+    align-items: center;
+}
+
+.right-well-image {
+    padding: 10px;
+    background: var(--tech-bg-alt);
+    border: 1px solid rgba(56, 189, 248, .25);
+}
+
+.right-well-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.strategy-tag {
+    color: var(--tech-cyan);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.strategy-copy h3 {
+    color: var(--tech-text);
+    font-size: 35px;
+    font-weight: 850;
+    margin: 12px 0 4px;
+}
+
+.strategy-copy h4 {
+    color: var(--tech-purple);
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.strategy-copy p {
+    color: var(--tech-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.strategy-tip {
+    margin-top: 22px;
+    padding: 15px 17px;
+    border-left: 3px solid var(--tech-cyan);
+    background: rgba(56, 189, 248, .07);
+    color: var(--tech-text);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+
+/* STRATEGY CARDS */
+
+.strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.strategy-card {
+    min-height: 260px;
+    padding: 30px 27px;
+    background: var(--tech-panel);
+    border: 1px solid rgba(184, 192, 204, .12);
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+.strategy-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(56, 189, 248, .45);
+}
+
+.strategy-card h3 {
+    color: var(--tech-text);
+    font-size: 23px;
+    font-weight: 850;
+    margin: 20px 0 5px;
+}
+
+.strategy-card h4 {
+    color: var(--tech-purple);
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.strategy-card p {
+    color: var(--tech-muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* ENDING */
+
+.tech-ending {
+    padding: 85px 8%;
+    text-align: center;
+    background: var(--tech-bg);
+}
+
+.tech-ending h2 {
+    color: var(--tech-text);
+    font-size: clamp(27px, 4vw, 40px);
+    font-weight: 850;
+    margin: 15px 0;
+}
+
+.tech-ending p {
+    color: var(--tech-muted);
+    line-height: 1.9;
+}
+
+.tech-ending a {
+    margin-top: 12px;
+}
+
+
+/* REFERENCES */
+
+.tech-references {
+    padding: 35px 0 30px;
+    background: var(--tech-bg);
+    border-top: 1px solid rgba(184, 192, 204, .14);
+}
+
+.tech-references .references-heading {
+    margin-bottom: 14px;
+}
+
+.tech-references .references-heading span {
+    color: var(--tech-cyan);
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+
+.tech-references .references-heading h2 {
+    color: var(--tech-text);
+    font-size: 20px;
+    margin: 5px 0 0;
+}
+
+.tech-references .references-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+}
+
+.tech-references .references-list a {
+    color: var(--tech-muted);
+    font-size: 12px;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+}
+
+.tech-references .references-list a:hover {
+    color: var(--tech-cyan);
+    border-color: var(--tech-cyan);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .technique-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .strategy-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .right-well-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .right-well-image {
+        max-width: 760px;
+        margin: 0 auto;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .tech-hero {
+        min-height: 430px;
+        padding: 80px 7%;
+    }
+
+    .tech-hero-mark {
+        right: 3%;
+        bottom: -20px;
+        font-size: 180px;
+    }
+
+    .tech-section,
+    .strategy-section {
+        padding: 65px 6%;
+    }
+
+    .technique-grid,
+    .strategy-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .technique-image {
+        height: 230px;
+    }
+
+    .tech-ending {
+        padding: 65px 7%;
+    }
+
+    .tech-references {
+        padding: 30px 7%;
+    }
+
+    .tech-references .references-list {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+}
