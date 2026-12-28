@@ -1,357 +1,972 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Competition | Classic Tetris</title>
 
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/competition.css">
 </head>
 
 <body>
 
-<header>
-    <nav class="navbar navbar-expand-lg navbar-dark">
-        <div class="container-fluid px-0">
-            <a class="navbar-brand logo" href="index.html">CLASSIC TETRIS</a>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-0">
 
-            <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-                aria-controls="mainNavbar" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
+                <a class="navbar-brand logo" href="index.html">
+                    CLASSIC TETRIS
+                </a>
 
-            <div class="collapse navbar-collapse" id="mainNavbar">
-                <ul class="navbar-nav">
-                    <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
-                    <li class="nav-item"><a class="nav-link" href="history.html">HISTORY</a></li>
-                    <li class="nav-item"><a class="nav-link" href="gameplay.html">GAMEPLAY</a></li>
-                    <li class="nav-item"><a class="nav-link" href="techniques.html">TECHNIQUES</a></li>
-                    <li class="nav-item"><a class="nav-link active" href="competition.html">COMPETITION</a></li>
-                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
-                </ul>
-            </div>
-        </div>
-    </nav>
-</header>
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
 
-<main>
+                    <span class="navbar-toggler-icon"></span>
+                </button>
 
-    <section class="competition-hero">
-        <div class="competition-hero-overlay"></div>
+                <div class="collapse navbar-collapse" id="mainNavbar">
 
-        <div class="competition-hero-content">
-            <span class="competition-kicker">THE WORLD OF CLASSIC TETRIS</span>
-            <h1>COMPETITION</h1>
-            <h2>從經典遊戲，到世界競技舞台</h2>
-            <p>
-                當 Tetris 不再只是個人挑戰，
-                世界各地的玩家便開始在同一個舞台上競爭。
-            </p>
-            <a href="#ctwc-intro" class="competition-button">探索競技世界 ↓</a>
-        </div>
-    </section>
+                    <ul class="navbar-nav">
 
-    <section class="competition-intro" id="ctwc-intro">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">HOME</a>
+                        </li>
 
-        <div class="competition-heading">
-            <span>01 / WORLD CHAMPIONSHIP</span>
-            <h2>Classic Tetris World Championship</h2>
-            <p>CTWC｜經典俄羅斯方塊世界錦標賽</p>
-        </div>
+                        <li class="nav-item">
+                            <a class="nav-link" href="history.html">HISTORY</a>
+                        </li>
 
-        <div class="ctwc-intro-layout">
+                        <li class="nav-item">
+                            <a class="nav-link" href="gameplay.html">GAMEPLAY</a>
+                        </li>
 
-            <div class="ctwc-intro-image">
-                <img src="images/competition/s2.jpg" alt="CTWC 東北區賽事現場">
-            </div>
+                        <li class="nav-item">
+                            <a class="nav-link" href="techniques.html">TECHNIQUES</a>
+                        </li>
 
-            <div class="ctwc-intro-content">
-                <span class="content-tag">EST. 2010</span>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="competition.html">COMPETITION</a>
+                        </li>
 
-                <h3>讓經典遊戲成為競技舞台</h3>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">ABOUT</a>
+                        </li>
 
-                <p>
-                    Classic Tetris World Championship，
-                    簡稱 CTWC，是以經典 NES Tetris 為核心的競技賽事。
-                    自 2010 年舉辦第一屆世界錦標賽以來，
-                    吸引來自世界各地的玩家參與。
-                </p>
+                    </ul>
 
-                <p>
-                    選手必須在相同的遊戲條件下，
-                    展現操作速度、反應能力與堆疊策略。
-                    原本單純的消除遊戲，也因此發展成具有觀賞性與競爭性的電子競技。
-                </p>
-
-                <div class="ctwc-facts">
-                    <div>
-                        <strong>2010</strong>
-                        <span>首屆賽事</span>
-                    </div>
-
-                    <div>
-                        <strong>NES</strong>
-                        <span>經典遊戲平台</span>
-                    </div>
-
-                    <div>
-                        <strong>GLOBAL</strong>
-                        <span>國際玩家參與</span>
-                    </div>
                 </div>
             </div>
+        </nav>
+    </header>
 
-        </div>
 
-    </section>
+    <main>
 
-    <section class="competition-history">
+        <!-- HERO -->
+        <section class="competition-hero">
 
-        <div class="competition-heading">
-            <span>02 / THE JOURNEY</span>
-            <h2>從小型賽事到世界舞台</h2>
-            <p>THE GROWTH OF CTWC</p>
-        </div>
+            <div class="competition-hero-content">
 
-        <div class="competition-history-layout">
+                <span class="competition-kicker">
+                    FROM CLASSIC GAME TO GLOBAL COMPETITION
+                </span>
 
-            <div class="history-text">
-                <h3>從熱愛開始的競技文化</h3>
+                <h1>COMPETITION</h1>
 
-                <p>
-                    CTWC 的起源與紀錄片
-                    <em>Ecstasy of Order: The Tetris Masters</em>
-                    有關。這部作品記錄了經典 Tetris 玩家追求高分與挑戰極限的過程，
-                    也促成了 2010 年第一屆世界錦標賽。
-                </p>
+                <h2>當經典遊戲成為競技舞台</h2>
 
                 <p>
-                    隨著賽事逐年發展，
-                    越來越多不同世代與不同國家的玩家加入。
-                    比賽也逐漸從早期的復古遊戲活動，
-                    成為受到全球觀眾關注的競技盛事。
+                    從世界錦標賽到新世代選手的崛起，
+                    Classic Tetris 不只是記憶中的經典遊戲，
+                    更是一場持續突破極限的競技挑戰。
                 </p>
 
-                <p>
-                    如今，CTWC 除了世界錦標賽，
-                    也舉辦地區賽事與線上活動，
-                    讓更多玩家有機會參與經典 Tetris 的競技社群。
-                </p>
+                <a href="#competitive-intro" class="competition-button">
+                    探索競技世界 ↓
+                </a>
+
             </div>
 
-            <div class="history-image">
-                <img src="images/competition/s1.jpg" alt="CTWC 舞台上的選手與比賽畫面">
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="competition-intro" id="competitive-intro">
+
+            <div class="competition-heading">
+                <span>01 / COMPETITIVE TETRIS</span>
+                <h2>什麼是競技 Tetris？</h2>
+                <p>MORE THAN JUST A GAME</p>
             </div>
 
-        </div>
+            <div class="competition-intro-content">
 
-    </section>
-
-    <section class="competition-format">
-
-        <div class="competition-heading">
-            <span>03 / TOURNAMENT FORMAT</span>
-            <h2>比賽是如何進行的？</h2>
-            <p>FROM QUALIFYING TO THE FINALS</p>
-        </div>
-
-        <div class="format-grid">
-
-            <article class="format-card">
-                <span class="format-number">01</span>
-                <h3>資格賽</h3>
-                <h4>QUALIFYING ROUND</h4>
-                <p>
-                    選手透過遊玩 NES Tetris 的 A-Type 模式，
-                    挑戰更高的分數。
-                    資格賽成績會影響選手在正式賽事中的排名與分組。
-                </p>
-            </article>
-
-            <article class="format-card">
-                <span class="format-number">02</span>
-                <h3>正式對戰</h3>
-                <h4>HEAD-TO-HEAD</h4>
-                <p>
-                    兩位選手同時進行遊戲，
-                    使用相同的方塊排列順序，
-                    透過分數決定每一場比賽的勝負。
-                </p>
-            </article>
-
-            <article class="format-card">
-                <span class="format-number">03</span>
-                <h3>晉級與決賽</h3>
-                <h4>ELIMINATION & FINALS</h4>
-                <p>
-                    選手在對戰中爭取勝利，
-                    逐步晉級下一輪。
-                    最終由表現最出色的選手爭奪世界冠軍。
-                </p>
-            </article>
-
-        </div>
-
-        <div class="format-image">
-            <img src="images/competition/m2.jpg" alt="CTWC 多位選手同時進行比賽">
-            <div class="format-image-caption">
-                <span>THE COMPETITION</span>
-                <p>相同的遊戲條件，不同的操作與策略。</p>
-            </div>
-        </div>
-
-    </section>
-
-    <section class="competition-matches">
-
-        <div class="competition-heading">
-            <span>04 / CLASSIC MATCHES</span>
-            <h2>經典對決</h2>
-            <p>EVERY MOVE MATTERS</p>
-        </div>
-
-        <p class="matches-intro">
-            在 CTWC 的舞台上，選手不只需要追求高分，
-            還必須隨時觀察對手的表現。
-            即使一方先結束遊戲，另一方仍可能繼續挑戰更高分數，
-            讓比賽充滿變化。
-        </p>
-
-        <div class="match-gallery">
-
-            <article class="match-card match-large">
-                <img src="images/competition/m1.jpg" alt="Joseph 與 Jonas 的 CTWC 對戰">
-                <div class="match-caption">
-                    <span>HEAD-TO-HEAD</span>
-                    <h3>正面對決</h3>
-                </div>
-            </article>
-
-            <article class="match-card">
-                <img src="images/competition/p1.jpg" alt="CTWC 選手對戰畫面">
-                <div class="match-caption">
-                    <span>COMPETITIVE PLAY</span>
-                    <h3>分數之爭</h3>
-                </div>
-            </article>
-
-            <article class="match-card">
-                <img src="images/competition/m3.jpg" alt="CTWC 決賽選手對戰">
-                <div class="match-caption">
-                    <span>THE FINALS</span>
-                    <h3>決賽時刻</h3>
-                </div>
-            </article>
-
-        </div>
-
-    </section>
-
-    <section class="competition-champions">
-
-        <div class="competition-heading">
-            <span>05 / WORLD CHAMPIONS</span>
-            <h2>世界冠軍</h2>
-            <p>THE PLAYERS WHO MADE HISTORY</p>
-        </div>
-
-        <div class="champion-grid">
-
-            <article class="champion-card">
-                <div class="champion-image">
-                    <img src="images/competition/c2.jpg" alt="2017 年 CTWC 冠軍">
-                    <span class="champion-year">2017</span>
-                </div>
-
-                <div class="champion-content">
-                    <h3>2017 Champion</h3>
+                <div>
                     <p>
-                        2017 年 CTWC 冠軍。
-                        經典賽事留下的每一座獎盃，
-                        都代表著選手長時間練習與競技實力的累積。
+                        對一般玩家來說，Tetris 是一款透過排列方塊、
+                        消除水平列來獲得分數的益智遊戲。
+                        但在競技舞台上，玩家必須面對更高的挑戰。
+                    </p>
+
+                    <p>
+                        選手除了需要快速判斷方塊的位置，
+                        還必須掌握堆疊策略、操作速度與遊戲節奏。
+                        隨著等級提高，方塊下落速度也會增加，
+                        每一次操作都可能影響最後的成績。
+                    </p>
+
+                    <p>
+                        不同玩家也發展出不同的操作方式，
+                        從傳統 DAS 到 Hypertapping，
+                        再到 Rolling，讓這款經典遊戲持續出現新的可能性。
                     </p>
                 </div>
-            </article>
 
-            <article class="champion-card">
-                <div class="champion-image">
-                    <img src="images/competition/c1.jpg" alt="2019 年 CTWC 冠軍與賽事人物合照">
-                    <span class="champion-year">2019</span>
+                <div class="competition-intro-image">
+                    <img src="images/competition/ctwc-players.jpg"
+                         alt="Classic Tetris 選手參加競技比賽">
                 </div>
 
-                <div class="champion-content">
-                    <h3>2019 Champion</h3>
+            </div>
+
+            <div class="competition-facts">
+
+                <div>
+                    <strong>2010</strong>
+                    <span>CTWC 首屆賽事</span>
+                </div>
+
+                <div>
+                    <strong>NES</strong>
+                    <span>經典競技平台</span>
+                </div>
+
+                <div>
+                    <strong>GLOBAL</strong>
+                    <span>全球玩家參與</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTWC -->
+        <section class="ctwc-section">
+
+            <div class="competition-heading">
+                <span>02 / CLASSIC TETRIS WORLD CHAMPIONSHIP</span>
+                <h2>Classic Tetris 世界錦標賽</h2>
+                <p>THE STAGE OF THE WORLD'S BEST PLAYERS</p>
+            </div>
+
+            <div class="ctwc-layout">
+
+                <div class="ctwc-image">
+                    <img src="images/competition/ctwc-stage.jpg"
+                         alt="Classic Tetris World Championship 比賽現場">
+                </div>
+
+                <div class="ctwc-content">
+
+                    <h3>CTWC 是什麼？</h3>
+
                     <p>
-                        2019 年 CTWC 冠軍 Joseph Saelee，
-                        以年輕選手的身分在競技舞台上受到矚目，
-                        也展現了新世代玩家的實力。
+                        Classic Tetris World Championship，
+                        簡稱 CTWC，是以經典 NES Tetris 為核心的競技賽事。
                     </p>
+
+                    <p>
+                        第一屆 CTWC 於 2010 年舉辦。
+                        賽事的發展與紀錄片
+                        <em>Ecstasy of Order: The Tetris Masters</em>
+                        有密切關係。這部紀錄片記錄了早期玩家
+                        挑戰高分與追求 Tetris 極限的過程。
+                    </p>
+
+                    <p>
+                        隨著直播與社群發展，CTWC 逐漸吸引來自不同國家的玩家，
+                        成為 Classic Tetris 最具代表性的競技舞台之一。
+                    </p>
+
+                    <a href="https://thectwc.com/"
+                       target="_blank" rel="noopener noreferrer">
+                        前往 CTWC 官方網站 →
+                    </a>
+
                 </div>
-            </article>
 
-        </div>
+            </div>
 
-        <div class="champion-note">
-            <h3>傳承不只存在於獎盃</h3>
-            <p>
-                每一屆賽事都有新的選手加入，
-                也有不同世代的玩家持續挑戰極限。
-                這份對經典 Tetris 的熱愛，
-                讓競技文化不斷延續。
+            <div class="ctwc-gallery">
+
+                <img src="images/competition/hero.jpg"
+                     alt="CTWC 比賽大螢幕">
+
+                <img src="images/competition/ctwc-players.jpg"
+                     alt="選手參與 CTWC">
+
+            </div>
+
+        </section>
+
+
+        <!-- TOURNAMENT FORMAT -->
+        <section class="tournament-section">
+
+            <div class="competition-heading">
+                <span>03 / TOURNAMENT FORMAT</span>
+                <h2>比賽如何進行？</h2>
+                <p>FROM QUALIFICATION TO FINALS</p>
+            </div>
+
+            <div class="tournament-image">
+                <img src="images/competition/tournament-match.jpg"
+                     alt="兩位選手進行 Tetris 對戰">
+            </div>
+
+            <div class="tournament-steps">
+
+                <article class="tournament-step">
+
+                    <span>01</span>
+
+                    <h3>Qualification</h3>
+
+                    <h4>資格賽</h4>
+
+                    <p>
+                        選手透過指定遊戲模式挑戰成績，
+                        主辦單位依照資格賽結果安排後續排名與種子順位。
+                        資格賽成績也會影響選手進入正式淘汰賽的位置。
+                    </p>
+
+                </article>
+
+                <article class="tournament-step">
+
+                    <span>02</span>
+
+                    <h3>Tournament Bracket</h3>
+
+                    <h4>淘汰賽</h4>
+
+                    <p>
+                        選手依照賽事分組進行對戰，
+                        勝出的玩家繼續晉級。
+                        不同年度的賽事可能採用不同的分組與晉級制度。
+                    </p>
+
+                </article>
+
+                <article class="tournament-step">
+
+                    <span>03</span>
+
+                    <h3>Finals</h3>
+
+                    <h4>決賽</h4>
+
+                    <p>
+                        最後由晉級選手爭奪冠軍。
+                        對戰時，雙方通常會同時進行遊戲，
+                        比較每局的分數，並依照賽事規則決定勝負。
+                    </p>
+
+                </article>
+
+            </div>
+
+            <div class="tournament-extra">
+
+                <img src="images/competition/tournament-qualifier.jpg"
+                     alt="Classic Tetris 資格賽畫面">
+
+                <div>
+                    <h3>不同組別，不同挑戰</h3>
+
+                    <p>
+                        CTWC 的賽制會依照年度調整，
+                        部分年度設有不同程度的競賽組別，
+                        讓更多玩家有機會參與賽事。
+                    </p>
+
+                    <p>
+                        如果想了解當年度的實際比賽方式，
+                        可以參考 CTWC 官方公布的規則。
+                    </p>
+
+                    <a href="https://thectwc.com/rules/"
+                       target="_blank" rel="noopener noreferrer">
+                        查看官方比賽規則 →
+                    </a>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PLAYERS -->
+        <section class="players-section">
+
+            <div class="competition-heading">
+                <span>04 / LEGENDS OF CLASSIC TETRIS</span>
+                <h2>競技舞台上的代表選手</h2>
+                <p>THE PLAYERS WHO SHAPED THE GAME</p>
+            </div>
+
+            <p class="players-intro">
+                從早期的世界冠軍，到使用新操作技術的年輕玩家，
+                不同選手在 Classic Tetris 的發展歷程中留下了自己的足跡。
             </p>
+
+            <div class="players-grid">
+
+                <article class="player-card">
+
+                    <div class="player-image">
+                        <img src="images/competition/jonas.jpg"
+                             alt="Jonas Neubauer">
+                    </div>
+
+                    <div class="player-content">
+
+                        <span class="player-era">THE DAS LEGEND</span>
+
+                        <h3>Jonas Neubauer</h3>
+
+                        <h4>七屆世界冠軍</h4>
+
+                        <p>
+                            Jonas Neubauer 是 Classic Tetris
+                            歷史上最具代表性的選手之一。
+                            他在 2010 年第一屆 CTWC 奪冠，
+                            並於 2010 至 2013 年連續四屆獲得冠軍。
+                        </p>
+
+                        <p>
+                            2015 至 2017 年，他再次連續三屆奪冠，
+                            總計七次獲得世界冠軍。
+                            他以穩定的 DAS 操作、精準的堆疊
+                            與豐富的比賽經驗聞名。
+                        </p>
+
+                        <p>
+                            Jonas 於 2021 年離世。
+                            為紀念他對競技 Tetris 的貢獻，
+                            CTWC 以他的名字命名世界冠軍獎盃。
+                        </p>
+
+                        <div class="player-achievement">
+                            <strong>7</strong>
+                            <span>CTWC 世界冠軍</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="player-card">
+
+                    <div class="player-image">
+                        <img src="images/competition/joseph.jpg"
+                             alt="Joseph Saelee">
+                    </div>
+
+                    <div class="player-content">
+
+                        <span class="player-era">THE HYPERTAPPING GENERATION</span>
+
+                        <h3>Joseph Saelee</h3>
+
+                        <h4>新世代操作的代表</h4>
+
+                        <p>
+                            Joseph Saelee 在 2018 年首次參加 CTWC，
+                            當時年僅 16 歲。
+                            他一路晉級決賽，並在最後擊敗
+                            七屆冠軍 Jonas Neubauer。
+                        </p>
+
+                        <p>
+                            這場比賽以 3：0 結束，
+                            Joseph 成功奪得 2018 年世界冠軍，
+                            並在 2019 年再次奪冠。
+                        </p>
+
+                        <p>
+                            他擅長使用 Hypertapping，
+                            透過快速反覆按壓方向鍵，
+                            讓方塊能夠高速移動。
+                            他的出現讓更多玩家開始注意這項技術。
+                        </p>
+
+                        <div class="player-achievement">
+                            <strong>2</strong>
+                            <span>CTWC 世界冠軍</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="player-card">
+
+                    <div class="player-image">
+                        <img src="images/competition/ericicx.jpg"
+                             alt="EricICX">
+                    </div>
+
+                    <div class="player-content">
+
+                        <span class="player-era">THE ROLLING CHAMPION</span>
+
+                        <h3>EricICX</h3>
+
+                        <h4>Rolling 競技代表</h4>
+
+                        <p>
+                            EricICX 是 Classic Tetris
+                            競技圈的重要選手之一，
+                            並在 2022 年獲得 CTWC 世界冠軍。
+                        </p>
+
+                        <p>
+                            他是 Rolling 技術受到關注的重要代表人物。
+                            Rolling 透過雙手配合控制器，
+                            讓方向輸入能夠以更高頻率觸發。
+                        </p>
+
+                        <p>
+                            他的競技表現也讓更多玩家開始研究
+                            Rolling 在高速遊戲中的應用。
+                        </p>
+
+                        <div class="player-achievement">
+                            <strong>2022</strong>
+                            <span>CTWC 世界冠軍</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="player-card">
+
+                    <div class="player-image">
+                        <img src="images/competition/cheez.jpg"
+                             alt="Cheez fish">
+                    </div>
+
+                    <div class="player-content">
+
+                        <span class="player-era">THE ROLLING PIONEER</span>
+
+                        <h3>Cheez_fish</h3>
+
+                        <h4>Rolling 技術的重要推動者</h4>
+
+                        <p>
+                            Cheez_fish 是 Rolling 技術發展過程中
+                            經常被提及的重要玩家。
+                        </p>
+
+                        <p>
+                            他將類似街機連打的操作概念
+                            應用到 NES Tetris，
+                            透過一隻手控制方向鍵，
+                            另一隻手敲擊控制器背面，
+                            讓方向鍵快速連續觸發。
+                        </p>
+
+                        <p>
+                            Rolling 的發展讓玩家不再只依賴
+                            單一手指快速點按，也拓展了競技操作的可能性。
+                        </p>
+
+                        <div class="player-achievement">
+                            <strong>ROLLING</strong>
+                            <span>技術發展的重要人物</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="player-card">
+
+                    <div class="player-image">
+                        <img src="images/competition/bluescuti.jpg"
+                             alt="Blue Scuti">
+                    </div>
+
+                    <div class="player-content">
+
+                        <span class="player-era">THE KILL SCREEN BREAKER</span>
+
+                        <h3>Blue Scuti</h3>
+
+                        <h4>遊戲極限突破者</h4>
+
+                        <p>
+                            Blue Scuti 的本名是 Willis Gibson。
+                            2024 年初，他因為成功推進 NES Tetris
+                            到達 Level 157 而受到全球關注。
+                        </p>
+
+                        <p>
+                            當時遊戲發生崩潰，
+                            這個事件被稱為 NES Tetris 的
+                            人類 Kill Screen 突破。
+                        </p>
+
+                        <p>
+                            這項成就讓更多人重新認識這款
+                            已經推出數十年的經典遊戲，
+                            也證明玩家仍能持續挑戰遊戲的極限。
+                        </p>
+
+                        <div class="player-achievement">
+                            <strong>157</strong>
+                            <span>突破至 Level 157</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <article class="player-card">
+
+                    <div class="player-image">
+                        <img src="images/competition/alext.jpg"
+                             alt="Alex Thach">
+                    </div>
+
+                    <div class="player-content">
+
+                        <span class="player-era">THE MODERN COMPETITOR</span>
+
+                        <h3>Alex Thach</h3>
+
+                        <h4>現代競技選手</h4>
+
+                        <p>
+                            Alex Thach 是現代 Classic Tetris
+                            競技圈的重要選手。
+                            他在 2024 年與 2025 年連續獲得 CTWC 冠軍。
+                        </p>
+
+                        <p>
+                            他展現了新世代選手在操作速度、
+                            堆疊策略與比賽經驗上的成熟度。
+                        </p>
+
+                        <p>
+                            他的表現也說明，
+                            Classic Tetris 的競爭並沒有停留在早期的技術，
+                            而是持續有新玩家加入並挑戰更高的水準。
+                        </p>
+
+                        <div class="player-achievement">
+                            <strong>2</strong>
+                            <span>連續兩屆世界冠軍</span>
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- TECHNIQUE EVOLUTION -->
+        <section class="evolution-section">
+
+            <div class="competition-heading">
+                <span>05 / EVOLUTION OF TECHNIQUES</span>
+                <h2>競技操作技術的演變</h2>
+                <p>THREE TECHNIQUES, DIFFERENT POSSIBILITIES</p>
+            </div>
+
+            <div class="evolution-intro">
+                <p>
+                    在 Classic Tetris 的競技發展中，
+                    玩家不斷尋找更快速、更有效率的操作方式。
+                    DAS、Hypertapping 與 Rolling
+                    也逐漸成為競技圈中重要的操作技術。
+                </p>
+            </div>
+
+            <div class="technique-evolution-grid">
+
+                <article class="evolution-card">
+
+                    <img src="images/competition/das.jpg"
+                         alt="DAS 操作方式">
+
+                    <div class="evolution-content">
+
+                        <span>01 / TRADITIONAL</span>
+
+                        <h3>DAS</h3>
+
+                        <h4>Delayed Auto Shift</h4>
+
+                        <p>
+                            按住方向鍵後，經過一段延遲時間，
+                            方塊便會自動連續移動。
+                            這種操作方式不需要持續快速點按，
+                            是早期競技玩家常見的操作方式。
+                        </p>
+
+                        <a href="techniques.html">
+                            了解 DAS →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evolution-card">
+
+                    <img src="images/competition/tap.jpg"
+                         alt="Hypertapping 操作方式">
+
+                    <div class="evolution-content">
+
+                        <span>02 / HIGH SPEED INPUT</span>
+
+                        <h3>Hypertapping</h3>
+
+                        <h4>快速連續點按</h4>
+
+                        <p>
+                            玩家以手指快速反覆按壓方向鍵，
+                            讓方塊在短時間內產生多次移動輸入。
+                            這種技術讓水平移動速度突破傳統 DAS 的限制。
+                        </p>
+
+                        <a href="techniques.html">
+                            了解 Hypertapping →
+                        </a>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evolution-card">
+
+                    <img src="images/competition/roll.jpg"
+                         alt="Rolling 操作方式">
+
+                    <div class="evolution-content">
+
+                        <span>03 / ADVANCED INPUT</span>
+
+                        <h3>Rolling</h3>
+
+                        <h4>雙手配合的高速輸入</h4>
+
+                        <p>
+                            一隻手放在方向鍵上，
+                            另一隻手透過手指敲擊控制器背面，
+                            使方向鍵快速連續觸發。
+                            這種方式讓玩家能夠進一步提高操作速度。
+                        </p>
+
+                        <a href="techniques.html">
+                            了解 Rolling →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+            <div class="evolution-note">
+                這些技術並不是單純的新技術取代舊技術，
+                而是提供玩家不同的操作選擇。
+            </div>
+
+        </section>
+
+
+        <!-- OTHER COMPETITIONS -->
+        <section class="other-competitions-section">
+
+            <div class="competition-heading">
+                <span>06 / BEYOND CTWC</span>
+                <h2>除了 CTWC，還有哪些競技賽事？</h2>
+                <p>THE CLASSIC TETRIS COMMUNITY</p>
+            </div>
+
+            <div class="other-competitions-intro">
+
+                <p>
+                    CTWC 雖然是最具代表性的 Classic Tetris
+                    世界錦標賽之一，但競技社群並不只有年度世界賽。
+                    玩家也能透過線上月賽、聯賽與地區活動，
+                    持續參與不同形式的競技。
+                </p>
+
+            </div>
+
+            <div class="community-feature">
+
+                <img src="images/competition/community-events.jpg"
+                     alt="Classic Tetris Monthly 線上比賽">
+
+                <div>
+                    <span>ONLINE COMMUNITY TOURNAMENT</span>
+
+                    <h3>Classic Tetris Monthly</h3>
+
+                    <p>
+                        Classic Tetris Monthly，簡稱 CTM，
+                        是經典 NES Tetris 社群中重要的線上賽事。
+                        它透過定期舉辦的比賽，
+                        讓不同程度的玩家都能參與競技。
+                    </p>
+
+                    <p>
+                        CTM 設有不同程度的競賽組別，
+                        玩家可以依照自己的能力參加適合的比賽。
+                        對於想要開始接觸競技 Tetris 的玩家來說，
+                        是認識社群與累積經驗的途徑之一。
+                    </p>
+
+                    <a href="https://ctm.gg/"
+                       target="_blank" rel="noopener noreferrer">
+                        CTM 官方網站 →
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="competition-list">
+
+                <article>
+
+                    <span>01</span>
+
+                    <div>
+                        <h3>Classic Tetris League</h3>
+
+                        <p>
+                            CTL 採用聯賽形式，
+                            透過不同賽季與分組安排，
+                            讓玩家能夠在一段時間內持續競爭。
+                        </p>
+
+                        <a href="https://matcherino.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            查看聯賽資訊 →
+                        </a>
+                    </div>
+
+                </article>
+
+                <article>
+
+                    <span>02</span>
+
+                    <div>
+                        <h3>CTWC Regional Tournaments</h3>
+
+                        <p>
+                            CTWC 除了主要世界賽事，
+                            也會舉辦不同地區的活動，
+                            讓當地玩家有機會參與現場競技。
+                        </p>
+
+                        <a href="https://thectwc.com/"
+                           target="_blank" rel="noopener noreferrer">
+                            查看 CTWC 賽事 →
+                        </a>
+                    </div>
+
+                </article>
+
+                <article>
+
+                    <span>03</span>
+
+                    <div>
+                        <h3>Tetris Brawl & Tetris Wars</h3>
+
+                        <p>
+                            這類活動偏向多人競爭與社群交流，
+                            透過不同的比賽形式，
+                            讓玩家體驗不同於傳統一對一比賽的樂趣。
+                        </p>
+
+                        <a href="https://ctm.gg/servers/"
+                           target="_blank" rel="noopener noreferrer">
+                            查看社群活動 →
+                        </a>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LEVEL 157 -->
+        <section class="limit-section">
+
+            <div class="competition-heading">
+                <span>07 / BREAKING THE LIMITS</span>
+                <h2>突破遊戲的極限</h2>
+                <p>BEYOND LEVEL 29</p>
+            </div>
+
+            <div class="limit-layout">
+
+                <div class="limit-image">
+                    <img src="images/competition/level-157.jpg"
+                         alt="NES Tetris Level 157 遊戲畫面">
+                </div>
+
+                <div class="limit-content">
+
+                    <span>2024 / BLUE SCUTI</span>
+
+                    <h3>Level 157：人類玩家的突破</h3>
+
+                    <p>
+                        NES Tetris 的遊戲速度會隨著等級提高而增加。
+                        當玩家進入高等級後，
+                        方塊下落速度會變得非常快，
+                        操作難度也大幅提升。
+                    </p>
+
+                    <p>
+                        2024 年 1 月，
+                        13 歲的 Willis Gibson，
+                        也就是 Blue Scuti，
+                        在遊玩 NES Tetris 時達成 Level 157，
+                        最終讓遊戲發生崩潰。
+                    </p>
+
+                    <p>
+                        這項成就被廣泛稱為人類玩家首次達成
+                        NES Tetris Kill Screen，
+                        讓這款經典遊戲再次受到全球關注。
+                    </p>
+
+                    <div class="level-number">
+                        <strong>157</strong>
+                        <span>LEVEL REACHED</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ENDING -->
+        <section class="competition-ending">
+
+            <span>THE GAME NEVER STOPS</span>
+
+            <h2>經典不會停留在過去。</h2>
+
+            <p>
+                從第一場世界錦標賽，到不斷突破遊戲極限的選手，
+                Classic Tetris 的競技故事仍在繼續。
+            </p>
+
+            <a href="techniques.html">
+                EXPLORE TECHNIQUES →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- REFERENCES -->
+    <section class="references-section">
+
+        <div class="container">
+
+            <div class="references-heading">
+                <span>REFERENCES</span>
+                <h2>參考資料</h2>
+            </div>
+
+            <div class="references-list">
+
+                <a href="https://thectwc.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    Classic Tetris World Championship
+                </a>
+
+                <a href="https://thectwc.com/history/"
+                   target="_blank" rel="noopener noreferrer">
+                    CTWC – History
+                </a>
+
+                <a href="https://thectwc.com/rules/"
+                   target="_blank" rel="noopener noreferrer">
+                    CTWC – Official Rules
+                </a>
+
+                <a href="https://ctm.gg/"
+                   target="_blank" rel="noopener noreferrer">
+                    Classic Tetris Monthly
+                </a>
+
+                <a href="https://harddrop.com/wiki/Tetris_Wiki"
+                   target="_blank" rel="noopener noreferrer">
+                    Hard Drop – Tetris Wiki
+                </a>
+
+                <a href="https://www.youtube.com/watch?v=L_UPHsGR6fM"
+                   target="_blank" rel="noopener noreferrer">
+                    CTWC 2018 Finals – Jonas vs. Joseph
+                </a>
+
+            </div>
+
         </div>
 
     </section>
 
-    <section class="competition-ending">
 
-        <span>BEYOND THE GAME</span>
+    <footer>
+        <p>CLASSIC TETRIS — BEYOND THE BLOCKS</p>
+        <a href="about.html">關於我們</a>
+        <p>© 2026 Classic Tetris Project</p>
+    </footer>
 
-        <h2>經典不會結束，挑戰也不會停止。</h2>
 
-        <p>
-            從最初的方塊消除，到世界級的競技舞台，
-            Tetris 持續以不同的方式帶給玩家挑戰。
-        </p>
-
-        <a href="techniques.html">EXPLORE TECHNIQUES →</a>
-
-    </section>
-
-</main>
-
-<section class="competition-references">
-
-    <div class="container">
-
-        <div class="references-heading">
-            <span>REFERENCES</span>
-            <h2>參考資料</h2>
-        </div>
-
-        <div class="references-list">
-            <a href="https://thectwc.com/" target="_blank" rel="noopener noreferrer">Classic Tetris World Championship – Official Website</a>
-            <a href="https://thectwc.com/history/" target="_blank" rel="noopener noreferrer">CTWC – History</a>
-            <a href="https://thectwc.com/rules/" target="_blank" rel="noopener noreferrer">CTWC – Official Rules</a>
-            <a href="https://thectwc.com/champions/jonas-neubauer/" target="_blank" rel="noopener noreferrer">CTWC – Jonas Neubauer</a>
-            <a href="https://tetrisinterest.com/classic-tetris-world-championship/" target="_blank" rel="noopener noreferrer">Tetris Interest – Classic Tetris World Championship</a>
-        </div>
-
-    </div>
-
-</section>
-
-<footer>
-    <p>CLASSIC TETRIS — BEYOND THE BLOCKS</p>
-    <a href="about.html">關於我們</a>
-    <p>© 2026 Classic Tetris Project</p>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
 </html>
