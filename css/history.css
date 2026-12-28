@@ -591,7 +591,7 @@
 ========================= */
 
 .references-section {
-    padding: 100px 0 80px;
+    padding: 65px 0 50px;
 
     background:
         radial-gradient(
@@ -609,24 +609,24 @@
 /* Heading */
 
 .references-heading {
-    margin-bottom: 50px;
+    margin-bottom: 30px;
 }
 
 .references-heading .section-label {
     display: inline-block;
     color: #38BDF8;
-    font-size: 12px;
+    font-size: 11px;
     font-weight: 700;
-    letter-spacing: 4px;
-    margin-bottom: 14px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
 }
 
 .references-heading h2 {
     color: #fff;
-    font-size: 38px;
+    font-size: 30px;
     font-weight: 800;
     letter-spacing: 1px;
-    margin-bottom: 12px;
+    margin-bottom: 8px;
 }
 
 .references-heading h2 span {
@@ -635,7 +635,7 @@
 
 .references-heading p {
     color: #B8C0CC;
-    font-size: 15px;
+    font-size: 13px;
 }
 
 /* Grid */
@@ -643,8 +643,8 @@
 .references-grid {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 18px;
-    max-width: 950px;
+    gap: 13px;
+    max-width: 850px;
     margin: 0 auto;
 }
 
@@ -654,8 +654,8 @@
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    min-height: 175px;
-    padding: 25px 28px;
+    min-height: 140px;
+    padding: 19px 22px;
 
     background: linear-gradient(
         135deg,
@@ -664,7 +664,7 @@
     );
 
     border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 14px;
+    border-radius: 12px;
 
     text-decoration: none;
     transition: all 0.3s ease;
@@ -719,29 +719,29 @@
 /* Card Content */
 
 .reference-content {
-    margin-top: 25px;
+    margin-top: 15px;
 }
 
 .reference-type {
     display: inline-block;
     color: #A78BFA;
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 700;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
 }
 
 .reference-content h5 {
     color: #fff;
-    font-size: 17px;
+    font-size: 15px;
     font-weight: 700;
     line-height: 1.5;
-    margin-bottom: 8px;
+    margin-bottom: 6px;
 }
 
 .reference-content p {
     color: #8D9AAF;
-    font-size: 13px;
+    font-size: 12px;
     margin: 0;
 }
 
@@ -750,13 +750,12 @@
 .references-footer {
     display: flex;
     align-items: center;
-    gap: 18px;
-
-    max-width: 950px;
-    margin: 50px auto 0;
+    gap: 15px;
+    max-width: 850px;
+    margin: 30px auto 0;
 
     color: #64748B;
-    font-size: 10px;
+    font-size: 9px;
     font-weight: 700;
     letter-spacing: 2px;
 }
@@ -771,7 +770,7 @@
 
 @media (max-width: 768px) {
     .references-section {
-        padding: 70px 0 55px;
+        padding: 50px 0 40px;
     }
 
     .references-grid {
@@ -779,14 +778,15 @@
     }
 
     .references-heading h2 {
-        font-size: 30px;
+        font-size: 27px;
     }
 
     .reference-card {
-        min-height: 155px;
+        min-height: 130px;
+        padding: 18px;
     }
 
     .references-footer {
-        margin-top: 35px;
+        margin-top: 25px;
     }
 }
