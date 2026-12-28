@@ -592,7 +592,54 @@
     }
 
 }
-<a href="https://www.world-of-nintendo.com/manuals/nes/tetris.shtml"
-   target="_blank" rel="noopener noreferrer">
-    Nintendo NES Tetris – Instruction Manual
-</a>
+.scoring-description {
+    text-align: center;
+    color: #B8C0CC;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.scoring-table-scroll {
+    width: 100%;
+    overflow-x: auto;
+    margin: 30px 0;
+}
+
+.nes-scoring-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+    text-align: center;
+    color: #B8C0CC;
+}
+
+.nes-scoring-table th,
+.nes-scoring-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    white-space: nowrap;
+}
+
+.nes-scoring-table thead th {
+    color: #38BDF8;
+    background: #1B263B;
+}
+
+.nes-scoring-table tbody th {
+    color: #FFFFFF;
+    text-align: left;
+}
+
+.nes-scoring-table .highlight-row {
+    background: rgba(167, 139, 250, 0.12);
+}
+
+.nes-scoring-table .highlight-row th,
+.nes-scoring-table .highlight-row td {
+    color: #A78BFA;
+    font-weight: bold;
+}
+
+.nes-scoring-table tbody tr:hover {
+    background-color: rgba(56, 189, 248, 0.08);
+}
