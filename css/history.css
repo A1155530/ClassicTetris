@@ -345,21 +345,18 @@
 .platform-tab-content {
     max-width: 900px;
     margin: 0 auto;
-
-    padding: 30px;
-    min-height: 210px;
-
+    padding: 0;
     border: 1px solid #334155;
     border-radius: 10px;
-
     background: #101522;
 }
 
 .platform-panel {
     display: grid;
-    grid-template-columns: 220px minmax(0, 1fr);
+    grid-template-columns: 0.35fr 1fr;
     align-items: start;
-    gap: 30px;
+    gap: 25px;
+    padding: 35px 40px;
 }
 
 .platform-year {
@@ -435,10 +432,6 @@
     .origin-grid {
         grid-template-columns: 1fr;
         gap: 30px;
-    }
-
-    .origin-visual {
-        min-height: 260px;
     }
 
     .creator-card {
