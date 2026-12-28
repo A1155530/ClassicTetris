@@ -1,0 +1,596 @@
+/* =========================
+   GAMEPLAY PAGE
+========================= */
+
+.gameplay-hero {
+    min-height: 420px;
+    padding: 90px 8%;
+    position: relative;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+
+    background:
+        radial-gradient(circle at 85% 40%,
+        rgba(56,189,248,0.13), transparent 30%),
+        linear-gradient(135deg, #101522, #111c31);
+}
+
+.gameplay-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 700px;
+}
+
+.gameplay-kicker,
+.gameplay-ending > span {
+    color: #A78BFA;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.gameplay-hero h1 {
+    color: #FFFFFF;
+    font-size: clamp(48px, 8vw, 80px);
+    font-weight: 900;
+    margin: 15px 0;
+}
+
+.gameplay-hero h2 {
+    color: #38BDF8;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.gameplay-hero p {
+    max-width: 600px;
+    color: #B8C0CC;
+    line-height: 1.9;
+    margin: 22px 0 30px;
+}
+
+.gameplay-button {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #38BDF8;
+    color: #101522;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.gameplay-button:hover {
+    background: #A78BFA;
+    transform: translateY(-3px);
+}
+
+.gameplay-hero-decoration {
+    position: absolute;
+    right: 5%;
+    bottom: 15px;
+
+    color: rgba(56,189,248,0.06);
+    font-size: clamp(80px, 17vw, 220px);
+    font-weight: 900;
+}
+
+
+/* SECTION COMMON */
+
+.gameplay-section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.gameplay-section-heading > span {
+    color: #A78BFA;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.gameplay-section-heading h2 {
+    color: #38BDF8;
+    font-size: clamp(27px, 4vw, 38px);
+    font-weight: bold;
+    margin: 12px 0 8px;
+}
+
+.gameplay-section-heading p {
+    color: #B8C0CC;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+
+/* INTRO */
+
+.gameplay-intro {
+    padding: 85px 8%;
+    background: #1B263B;
+}
+
+.intro-text {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.intro-text p {
+    color: #B8C0CC;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.gameplay-facts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 850px;
+    margin: 45px auto 0;
+}
+
+.fact-item {
+    padding: 25px;
+    text-align: center;
+    background: #101522;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.fact-item strong {
+    display: block;
+    color: #38BDF8;
+    font-size: 38px;
+    font-weight: 900;
+}
+
+.fact-item span {
+    color: #B8C0CC;
+    font-size: 14px;
+}
+
+
+/* TETROMINOES */
+
+.tetromino-section {
+    padding: 90px 8%;
+    background: #101522;
+}
+
+.tetromino-description {
+    color: #B8C0CC;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.tetromino-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.tetromino-card {
+    min-height: 230px;
+    padding: 25px 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: #1B263B;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.tetromino-card:hover {
+    transform: translateY(-5px);
+    border-color: #38BDF8;
+    box-shadow: 0 5px 20px rgba(56,189,248,0.12);
+}
+
+.piece-wrapper {
+    width: 130px;
+    height: 110px;
+
+    display: grid;
+    place-items: center;
+
+    cursor: pointer;
+    user-select: none;
+}
+
+.piece {
+    width: 100px;
+    height: 100px;
+
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(5, 1fr);
+    gap: 3px;
+
+    transition: transform 0.3s ease;
+}
+
+.piece span {
+    border-radius: 3px;
+    box-shadow: inset 0 0 0 2px rgba(255,255,255,0.12);
+}
+
+.piece-i span { background: #38BDF8; }
+.piece-o span { background: #FACC15; }
+.piece-t span { background: #A78BFA; }
+.piece-s span { background: #4ADE80; }
+.piece-z span { background: #F87171; }
+.piece-j span { background: #60A5FA; }
+.piece-l span { background: #FB923C; }
+
+.tetromino-card h3 {
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin: 15px 0 8px;
+}
+
+.tetromino-card p {
+    color: #38BDF8;
+    margin-bottom: 5px;
+}
+
+.tetromino-card > span {
+    color: #8D9AAF;
+    font-size: 12px;
+    text-align: center;
+}
+
+.rotation-hint {
+    color: #A78BFA;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+
+/* CONTROLS */
+
+.controls-section {
+    padding: 90px 8%;
+    background: #1B263B;
+}
+
+.controls-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.control-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 22px;
+    background: #101522;
+    border: 1px solid #334155;
+    border-radius: 8px;
+}
+
+.key-group {
+    min-width: 65px;
+    display: flex;
+    justify-content: center;
+}
+
+.control-item kbd {
+    padding: 10px 13px;
+    color: #38BDF8;
+    background: #1B263B;
+    border: 1px solid #38BDF8;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.control-item h3 {
+    color: #FFFFFF;
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.control-item p {
+    color: #8D9AAF;
+    font-size: 12px;
+    margin: 0;
+}
+
+.controls-note {
+    color: #8D9AAF;
+    text-align: center;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+
+/* RULES */
+
+.rules-section {
+    padding: 90px 8%;
+    background: #101522;
+}
+
+.rules-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.rule-card {
+    padding: 25px;
+    background: #1B263B;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.rule-card:hover {
+    border-color: #A78BFA;
+    transform: translateY(-5px);
+}
+
+.rule-number {
+    color: #38BDF8;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.rule-card h3 {
+    color: #FFFFFF;
+    font-size: 19px;
+    margin: 20px 0 12px;
+}
+
+.rule-card p {
+    color: #B8C0CC;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* SCORING */
+
+.scoring-section {
+    padding: 90px 8%;
+    background: #1B263B;
+}
+
+.scoring-table {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.scoring-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 15px;
+
+    padding: 18px 25px;
+    color: #B8C0CC;
+
+    background: #101522;
+    border-bottom: 1px solid #334155;
+}
+
+.scoring-header {
+    color: #38BDF8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.scoring-row strong {
+    color: #FFFFFF;
+}
+
+.highlight-row {
+    border-left: 4px solid #A78BFA;
+    background: #17233A;
+}
+
+.highlight-row strong {
+    color: #A78BFA;
+}
+
+.scoring-note {
+    max-width: 750px;
+    margin: 20px auto 0;
+    color: #8D9AAF;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* ENDING */
+
+.gameplay-ending {
+    padding: 85px 8%;
+    text-align: center;
+
+    background:
+        radial-gradient(circle at 50% 0%,
+        rgba(56,189,248,0.10), transparent 45%),
+        #101522;
+}
+
+.gameplay-ending h2 {
+    color: #38BDF8;
+    font-size: clamp(26px, 4vw, 38px);
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.gameplay-ending p {
+    color: #B8C0CC;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.gameplay-ending a {
+    display: inline-block;
+    color: #38BDF8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.gameplay-ending a:hover {
+    color: #A78BFA;
+}
+
+
+/* REFERENCES */
+
+.references-section {
+    padding: 25px 8%;
+    background: #0B1020;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.references-heading {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.references-heading span {
+    color: #38BDF8;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.references-heading h2 {
+    color: #B8C0CC;
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.references-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+}
+
+.references-list a {
+    color: #8491A5;
+    font-size: 11px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.references-list a:hover {
+    color: #38BDF8;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 991px) {
+
+    .tetromino-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .controls-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .rules-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .gameplay-hero {
+        min-height: 400px;
+        padding: 75px 7%;
+    }
+
+    .gameplay-hero h2 {
+        font-size: 19px;
+    }
+
+    .gameplay-intro,
+    .tetromino-section,
+    .controls-section,
+    .rules-section,
+    .scoring-section {
+        padding: 65px 6%;
+    }
+
+    .gameplay-facts {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .tetromino-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .tetromino-card {
+        min-height: 210px;
+        padding: 18px 10px;
+    }
+
+    .controls-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .rules-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .scoring-row {
+        padding: 15px 12px;
+        font-size: 13px;
+    }
+
+    .references-section {
+        padding: 22px 6%;
+    }
+
+    .references-list {
+        flex-direction: column;
+        gap: 9px;
+    }
+
+    .gameplay-ending {
+        padding: 65px 7%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .tetromino-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
