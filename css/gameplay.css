@@ -584,6 +584,33 @@
     }
 
 }
+.scoring-table-scroll {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #38BDF8 #1B263B;
+}
+
+.scoring-table-scroll::-webkit-scrollbar {
+    height: 7px;
+}
+
+.scoring-table-scroll::-webkit-scrollbar-track {
+    background: #1B263B;
+    border-radius: 10px;
+}
+
+.scoring-table-scroll::-webkit-scrollbar-thumb {
+    background: #38BDF8;
+    border-radius: 10px;
+}
+
+.scoring-table-scroll::-webkit-scrollbar-thumb:hover {
+    background: #A78BFA;
+}
+
+.scoring-table-scroll::-webkit-scrollbar-button {
+    display: none;
+}
 
 @media (max-width: 380px) {
 
