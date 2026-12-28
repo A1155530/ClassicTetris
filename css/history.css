@@ -587,207 +587,59 @@
    }
 
 }
-/* =========================
-   References Section
-========================= */
+/* References */
 
 .references-section {
-    padding: 65px 0 50px;
-
-    background:
-        radial-gradient(
-            circle at 10% 20%,
-            rgba(56, 189, 248, 0.10),
-            transparent 35%
-        ),
-        radial-gradient(
-            circle at 90% 80%,
-            rgba(167, 139, 250, 0.12),
-            transparent 35%
-        ),
-        #1B263B;
+    padding: 25px 8%;
+    background: #0B1020;
+    border-top: 1px solid rgba(255,255,255,0.08);
 }
-/* Heading */
 
 .references-heading {
-    margin-bottom: 30px;
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    margin-bottom: 12px;
 }
 
-.references-heading .section-label {
-    display: inline-block;
+.references-heading span {
     color: #38BDF8;
-    font-size: 11px;
-    font-weight: 700;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
 }
 
 .references-heading h2 {
-    color: #fff;
-    font-size: 30px;
-    font-weight: 800;
-    letter-spacing: 1px;
-    margin-bottom: 8px;
-}
-
-.references-heading h2 span {
-    color: #A78BFA;
-}
-
-.references-heading p {
     color: #B8C0CC;
-    font-size: 13px;
-}
-
-/* Grid */
-
-.references-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 13px;
-    max-width: 850px;
-    margin: 0 auto;
-}
-
-/* Card */
-
-.reference-card {
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    min-height: 140px;
-    padding: 19px 22px;
-
-    background: linear-gradient(
-        135deg,
-        rgba(27, 38, 59, 0.95),
-        rgba(21, 31, 49, 0.95)
-    );
-
-    border: 1px solid rgba(255, 255, 255, 0.08);
-    border-radius: 12px;
-
-    text-decoration: none;
-    transition: all 0.3s ease;
-}
-
-.reference-card:hover {
-    transform: translateY(-5px);
-    border-color: rgba(56, 189, 248, 0.65);
-
-    box-shadow:
-        0 10px 30px rgba(0, 0, 0, 0.2),
-        0 0 18px rgba(56, 189, 248, 0.08);
-}
-
-/* Card Top */
-
-.reference-top {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.reference-number {
-    color: #38BDF8;
-    font-size: 13px;
-    font-weight: 800;
-    letter-spacing: 2px;
-}
-
-.reference-icon {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-    width: 30px;
-    height: 30px;
-
-    color: #A78BFA;
-    background: rgba(167, 139, 250, 0.1);
-    border-radius: 50%;
-
-    font-size: 16px;
-    transition: all 0.3s ease;
-}
-
-.reference-card:hover .reference-icon {
-    color: #101522;
-    background: #38BDF8;
-    transform: translate(2px, -2px);
-}
-
-/* Card Content */
-
-.reference-content {
-    margin-top: 15px;
-}
-
-.reference-type {
-    display: inline-block;
-    color: #A78BFA;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 1.5px;
-    margin-bottom: 7px;
-}
-
-.reference-content h5 {
-    color: #fff;
-    font-size: 15px;
-    font-weight: 700;
-    line-height: 1.5;
-    margin-bottom: 6px;
-}
-
-.reference-content p {
-    color: #8D9AAF;
-    font-size: 12px;
+    font-size: 14px;
+    font-weight: 600;
     margin: 0;
 }
 
-/* Footer */
-
-.references-footer {
+.references-list {
     display: flex;
-    align-items: center;
-    gap: 15px;
-    max-width: 850px;
-    margin: 30px auto 0;
-
-    color: #64748B;
-    font-size: 9px;
-    font-weight: 700;
-    letter-spacing: 2px;
+    flex-wrap: wrap;
+    gap: 8px 22px;
 }
 
-.references-line {
-    flex: 1;
-    height: 1px;
-    background: rgba(255, 255, 255, 0.12);
+.references-list a {
+    color: #8491A5;
+    font-size: 11px;
+    text-decoration: none;
+    transition: 0.2s;
 }
 
-/* Responsive */
+.references-list a:hover {
+    color: #38BDF8;
+}
 
 @media (max-width: 768px) {
     .references-section {
-        padding: 50px 0 40px;
+        padding: 22px 6%;
     }
 
-    .references-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .references-heading h2 {
-        font-size: 27px;
-    }
-
-    .reference-card {
-        min-height: 130px;
-        padding: 18px;
-    }
-
-    .references-footer {
-        margin-top: 25px;
+    .references-list {
+        flex-direction: column;
+        gap: 9px;
     }
 }
