@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gameplay | Classic Tetris</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/gameplay.css">
+
+    <script src="js/gameplay.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid px-0">
+
+                <a class="navbar-brand logo" href="index.html">
+                    CLASSIC TETRIS
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="mainNavbar">
+
+                    <ul class="navbar-nav">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">HOME</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="history.html">HISTORY</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="gameplay.html">GAMEPLAY</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="techniques.html">TECHNIQUES</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="competition.html">COMPETITION</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html">ABOUT</a>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="gameplay-hero">
+
+            <div class="gameplay-hero-content">
+
+                <span class="gameplay-kicker">
+                    UNDERSTAND THE GAME
+                </span>
+
+                <h1>GAMEPLAY</h1>
+
+                <h2>掌握方塊，掌握遊戲節奏</h2>
+
+                <p>
+                    從認識七種方塊，到學習基本操作與消除規則。
+                    了解 Tetris 的遊戲機制，開始你的方塊挑戰。
+                </p>
+
+                <a href="#tetrominoes" class="gameplay-button">
+                    開始探索 ↓
+                </a>
+
+            </div>
+
+            <div class="gameplay-hero-decoration">
+                TETRIS
+            </div>
+
+        </section>
+
+
+        <!-- INTRODUCTION -->
+        <section class="gameplay-intro">
+
+            <div class="gameplay-section-heading">
+                <span>01 / INTRODUCTION</span>
+                <h2>什麼是 Tetris？</h2>
+                <p>THE BASIC IDEA OF THE GAME</p>
+            </div>
+
+            <div class="intro-text">
+
+                <p>
+                    Tetris 是一款以方塊排列為核心的益智遊戲。
+                    玩家需要控制從上方不斷落下的方塊，
+                    將它們排列在遊戲區域中。
+                </p>
+
+                <p>
+                    當一整條水平列被方塊填滿時，
+                    該列就會消除，玩家也會獲得分數。
+                    遊戲會持續進行，直到方塊堆疊到遊戲區域頂端。
+                </p>
+
+            </div>
+
+            <div class="gameplay-facts">
+
+                <div class="fact-item">
+                    <strong>7</strong>
+                    <span>種基本方塊</span>
+                </div>
+
+                <div class="fact-item">
+                    <strong>4</strong>
+                    <span>格組成一個方塊</span>
+                </div>
+
+                <div class="fact-item">
+                    <strong>10</strong>
+                    <span>格寬的標準遊戲區域</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- TETROMINOES -->
+        <section class="tetromino-section" id="tetrominoes">
+
+            <div class="gameplay-section-heading">
+                <span>02 / THE SEVEN TETROMINOES</span>
+                <h2>認識七種方塊</h2>
+                <p>SEVEN SHAPES, ENDLESS POSSIBILITIES</p>
+            </div>
+
+            <p class="tetromino-description">
+                每個方塊都由四個小方格組成。
+                點擊下方方塊，可以觀察不同方向的形狀。
+            </p>
+
+            <div class="tetromino-grid">
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="i"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 I 型方塊">
+
+                        <div class="piece piece-i">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>I-TETROMINO</h3>
+                    <p>長條形方塊</p>
+                    <span>適合一次消除四列</span>
+                </article>
+
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="o"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 O 型方塊">
+
+                        <div class="piece piece-o">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>O-TETROMINO</h3>
+                    <p>正方形方塊</p>
+                    <span>形狀固定，不需要旋轉</span>
+                </article>
+
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="t"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 T 型方塊">
+
+                        <div class="piece piece-t">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>T-TETROMINO</h3>
+                    <p>T 字形方塊</p>
+                    <span>適合多種排列方式</span>
+                </article>
+
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="s"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 S 型方塊">
+
+                        <div class="piece piece-s">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>S-TETROMINO</h3>
+                    <p>S 字形方塊</p>
+                    <span>需要注意左右空間</span>
+                </article>
+
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="z"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 Z 型方塊">
+
+                        <div class="piece piece-z">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>Z-TETROMINO</h3>
+                    <p>Z 字形方塊</p>
+                    <span>與 S 型方向相反</span>
+                </article>
+
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="j"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 J 型方塊">
+
+                        <div class="piece piece-j">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>J-TETROMINO</h3>
+                    <p>J 字形方塊</p>
+                    <span>適合填補不同角落</span>
+                </article>
+
+
+                <article class="tetromino-card">
+                    <div class="piece-wrapper" data-piece="l"
+                         role="button" tabindex="0"
+                         aria-label="旋轉 L 型方塊">
+
+                        <div class="piece piece-l">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+
+                    <h3>L-TETROMINO</h3>
+                    <p>L 字形方塊</p>
+                    <span>與 J 型方向相反</span>
+                </article>
+
+            </div>
+
+            <p class="rotation-hint">
+                CLICK TO ROTATE ／ 點擊方塊即可旋轉
+            </p>
+
+        </section>
+
+
+        <!-- CONTROLS -->
+        <section class="controls-section">
+
+            <div class="gameplay-section-heading">
+                <span>03 / BASIC CONTROLS</span>
+                <h2>基本操作方式</h2>
+                <p>LEARN HOW TO CONTROL THE BLOCKS</p>
+            </div>
+
+            <div class="controls-grid">
+
+                <div class="control-item">
+                    <div class="key-group">
+                        <kbd>←</kbd>
+                    </div>
+                    <div>
+                        <h3>向左移動</h3>
+                        <p>Move Left</p>
+                    </div>
+                </div>
+
+                <div class="control-item">
+                    <div class="key-group">
+                        <kbd>→</kbd>
+                    </div>
+                    <div>
+                        <h3>向右移動</h3>
+                        <p>Move Right</p>
+                    </div>
+                </div>
+
+                <div class="control-item">
+                    <div class="key-group">
+                        <kbd>↑</kbd>
+                    </div>
+                    <div>
+                        <h3>旋轉方塊</h3>
+                        <p>Rotate</p>
+                    </div>
+                </div>
+
+                <div class="control-item">
+                    <div class="key-group">
+                        <kbd>↓</kbd>
+                    </div>
+                    <div>
+                        <h3>加速下降</h3>
+                        <p>Soft Drop</p>
+                    </div>
+                </div>
+
+                <div class="control-item">
+                    <div class="key-group">
+                        <kbd>Space</kbd>
+                    </div>
+                    <div>
+                        <h3>直接落下</h3>
+                        <p>Hard Drop</p>
+                    </div>
+                </div>
+
+                <div class="control-item">
+                    <div class="key-group">
+                        <kbd>C</kbd>
+                    </div>
+                    <div>
+                        <h3>暫存方塊</h3>
+                        <p>Hold</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="controls-note">
+                ※ 不同 Tetris 版本的操作設定可能有所不同。
+            </p>
+
+        </section>
+
+
+        <!-- RULES -->
+        <section class="rules-section">
+
+            <div class="gameplay-section-heading">
+                <span>04 / GAME RULES</span>
+                <h2>遊戲規則</h2>
+                <p>HOW TO PLAY TETRIS</p>
+            </div>
+
+            <div class="rules-grid">
+
+                <article class="rule-card">
+                    <span class="rule-number">01</span>
+                    <h3>排列方塊</h3>
+                    <p>
+                        控制落下的方塊，調整位置與方向，
+                        讓它們緊密排列。
+                    </p>
+                </article>
+
+                <article class="rule-card">
+                    <span class="rule-number">02</span>
+                    <h3>完成水平列</h3>
+                    <p>
+                        當一整列的十個位置都被填滿，
+                        該列就會被消除。
+                    </p>
+                </article>
+
+                <article class="rule-card">
+                    <span class="rule-number">03</span>
+                    <h3>持續挑戰</h3>
+                    <p>
+                        消除方塊、累積分數，
+                        並應對逐漸加快的遊戲速度。
+                    </p>
+                </article>
+
+                <article class="rule-card">
+                    <span class="rule-number">04</span>
+                    <h3>避免堆疊到頂端</h3>
+                    <p>
+                        當方塊堆疊到遊戲區域頂端，
+                        遊戲便會結束。
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- SCORING -->
+        <section class="scoring-section">
+
+            <div class="gameplay-section-heading">
+                <span>05 / SCORING SYSTEM</span>
+                <h2>消除與計分</h2>
+                <p>MORE LINES, MORE POINTS</p>
+            </div>
+
+            <div class="scoring-table">
+
+                <div class="scoring-row scoring-header">
+                    <span>消除方式</span>
+                    <span>英文名稱</span>
+                    <span>消除列數</span>
+                </div>
+
+                <div class="scoring-row">
+                    <span>單消</span>
+                    <strong>Single</strong>
+                    <span>1 LINE</span>
+                </div>
+
+                <div class="scoring-row">
+                    <span>雙消</span>
+                    <strong>Double</strong>
+                    <span>2 LINES</span>
+                </div>
+
+                <div class="scoring-row">
+                    <span>三消</span>
+                    <strong>Triple</strong>
+                    <span>3 LINES</span>
+                </div>
+
+                <div class="scoring-row highlight-row">
+                    <span>四消</span>
+                    <strong>Tetris</strong>
+                    <span>4 LINES</span>
+                </div>
+
+            </div>
+
+            <p class="scoring-note">
+                Tetris 是一次消除四列的名稱，也是經典玩法中重要的得分方式。
+                實際分數會依遊戲版本與等級而有所不同。
+            </p>
+
+        </section>
+
+
+        <!-- ENDING -->
+        <section class="gameplay-ending">
+
+            <span>READY TO PLAY?</span>
+
+            <h2>理解規則，只是第一步。</h2>
+
+            <p>
+                熟悉基本玩法之後，
+                接下來就能探索更進階的操作技巧與競技策略。
+            </p>
+
+            <a href="techniques.html">
+                EXPLORE TECHNIQUES →
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- References -->
+    <section class="references-section">
+        <div class="container">
+
+            <div class="references-heading">
+                <span>REFERENCES</span>
+                <h2>參考資料</h2>
+            </div>
+
+            <div class="references-list">
+
+                <a href="https://tetris.com/play-tetris"
+                   target="_blank" rel="noopener noreferrer">
+                    Tetris – Official Game
+                </a>
+
+                <a href="https://tetris.com/"
+                   target="_blank" rel="noopener noreferrer">
+                    The Tetris Company
+                </a>
+
+                <a href="https://harddrop.com/wiki/Tetris_Wiki"
+                   target="_blank" rel="noopener noreferrer">
+                    Hard Drop – Tetris Wiki
+                </a>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer>
+        <p>CLASSIC TETRIS — BEYOND THE BLOCKS</p>
+        <a href="about.html">關於我們</a>
+        <p>© 2026 Classic Tetris Project</p>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
