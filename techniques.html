@@ -1,376 +1,347 @@
-\<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Techniques | Classic Tetris</title>
 
-\<html lang="zh-Hant"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Techniques | Classic Tetris\</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/techniques.css">
+</head>
 
-```
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/techniques.css">
-```
+<body>
 
-\</head>
+<header>
+    <nav class="navbar navbar-expand-lg navbar-dark">
+        <div class="container-fluid px-0">
+            <a class="navbar-brand logo" href="index.html">CLASSIC TETRIS</a>
 
-\<body>
+            <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#mainNavbar"
+                aria-controls="mainNavbar" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
 
-\<header>
-&#x20;   \<nav class="navbar navbar-expand-lg navbar-dark">
-&#x20;       \<div class="container-fluid px-0">
-&#x20;           \<a class="navbar-brand logo" href="index.html">CLASSIC TETRIS\</a>
-
-```
-        <button class="navbar-toggler" type="button"
-            data-bs-toggle="collapse" data-bs-target="#mainNavbar"
-            aria-controls="mainNavbar" aria-expanded="false"
-            aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="mainNavbar">
-            <ul class="navbar-nav">
-                <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
-                <li class="nav-item"><a class="nav-link" href="history.html">HISTORY</a></li>
-                <li class="nav-item"><a class="nav-link" href="gameplay.html">GAMEPLAY</a></li>
-                <li class="nav-item"><a class="nav-link active" href="techniques.html">TECHNIQUES</a></li>
-                <li class="nav-item"><a class="nav-link" href="competition.html">COMPETITION</a></li>
-                <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
-            </ul>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="history.html">HISTORY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gameplay.html">GAMEPLAY</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="techniques.html">TECHNIQUES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="competition.html">COMPETITION</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">ABOUT</a></li>
+                </ul>
+            </div>
         </div>
-    </div>
-</nav>
-```
+    </nav>
+</header>
 
-\</header>
+<main>
 
-\<main>
+    <section class="tech-hero">
+        <div class="tech-hero-content">
+            <span class="tech-kicker">FROM INPUT SPEED TO STACKING STRATEGY</span>
+            <h1>TECHNIQUES</h1>
+            <h2>不只放置方塊，更要掌握操作與策略</h2>
+            <p>
+                認識 NES Tetris 競技玩家常用的控制器操作技術，
+                並學習如何透過堆疊規劃創造消除機會。
+            </p>
+            <a href="#competitive-techniques" class="tech-button">開始探索 ↓</a>
+        </div>
 
-```
-<!-- HERO -->
-<section class="tech-hero">
-    <div class="tech-hero-content">
-        <span class="tech-kicker">FROM INPUT SPEED TO STACKING STRATEGY</span>
-        <h1>TECHNIQUES</h1>
-        <h2>不只放置方塊，更要掌握操作與策略</h2>
-        <p>
-            認識 NES Tetris 競技玩家常用的控制器操作技術，
-            並學習如何透過堆疊規劃創造消除機會。
+        <div class="tech-hero-mark" aria-hidden="true">技</div>
+    </section>
+
+    <section class="tech-section" id="competitive-techniques">
+
+        <div class="tech-section-heading">
+            <span>01 / COMPETITIVE TECHNIQUES</span>
+            <h2>競技操作技術</h2>
+            <p>HOW PLAYERS MOVE THE PIECES</p>
+        </div>
+
+        <p class="section-intro">
+            在 NES Tetris 中，方塊移動速度會影響玩家能否及時將方塊放到理想位置。
+            DAS、Hypertapping 與 Rolling 是競技玩家常見的方向輸入方式。
         </p>
-        <a href="#competitive-techniques" class="tech-button">開始探索 ↓</a>
-    </div>
 
-    <div class="tech-hero-mark" aria-hidden="true">技</div>
-</section>
+        <div class="technique-grid">
 
+            <article class="technique-card">
+                <div class="technique-image">
+                    <img src="images/techniques/das.jpg" alt="玩家使用 NES 控制器進行 DAS 操作">
+                    <span class="image-label">DAS</span>
+                </div>
 
-<!-- COMPETITIVE TECHNIQUES -->
-<section class="tech-section" id="competitive-techniques">
+                <div class="technique-copy">
+                    <span class="technique-number">01</span>
+                    <h3>DAS</h3>
+                    <h4>Delayed Auto Shift｜延遲自動連續移動</h4>
 
-    <div class="tech-section-heading">
-        <span>01 / COMPETITIVE TECHNIQUES</span>
-        <h2>競技操作技術</h2>
-        <p>HOW PLAYERS MOVE THE PIECES</p>
-    </div>
+                    <p>
+                        按住左或右方向鍵時，方塊會先移動，
+                        經過一段延遲後開始連續移動。
+                        玩家可以利用這段自動移動，把方塊快速送往場地一側。
+                    </p>
 
-    <p class="section-intro">
-        在 NES Tetris 中，方塊移動速度會影響玩家能否及時將方塊放到理想位置。
-        DAS、Hypertapping 與 Rolling 是競技玩家常見的方向輸入方式。
-    </p>
+                    <p class="technique-note">
+                        特色：以持續按住方向鍵控制移動，操作節奏相對穩定。
+                    </p>
+                </div>
+            </article>
 
-    <div class="technique-grid">
+            <article class="technique-card">
+                <div class="technique-image">
+                    <img src="images/techniques/tap.jpg" alt="玩家使用快速連續按鍵的 Hypertapping 技術">
+                    <span class="image-label">HYPERTAPPING</span>
+                </div>
 
-        <!-- DAS -->
-        <article class="technique-card">
-            <div class="technique-image">
-                <img src="images/techniques/das.jpg" alt="玩家使用 NES 控制器進行 DAS 操作">
-                <span class="image-label">DAS</span>
+                <div class="technique-copy">
+                    <span class="technique-number">02</span>
+                    <h3>Hypertapping</h3>
+                    <h4>高速連續點按</h4>
+
+                    <p>
+                        玩家以手指快速反覆按下方向鍵，
+                        讓方塊持續向同一側移動。
+                        這種方式不依賴按住方向鍵後的自動連續移動，
+                        而是靠快速輸入達成高速移動。
+                    </p>
+
+                    <p class="technique-note">
+                        特色：仰賴手指點按速度與節奏，也需要練習穩定性。
+                    </p>
+                </div>
+            </article>
+
+            <article class="technique-card">
+                <div class="technique-image">
+                    <img src="images/techniques/roll.jpg" alt="玩家以手指敲擊控制器進行 Rolling 操作">
+                    <span class="image-label">ROLLING</span>
+                </div>
+
+                <div class="technique-copy">
+                    <span class="technique-number">03</span>
+                    <h3>Rolling</h3>
+                    <h4>滾動式輸入</h4>
+
+                    <p>
+                        玩家將手指放在控制器背面或下方，
+                        透過連續敲擊控制器，使方向鍵快速反覆觸發。
+                        這種技巧能產生很高的輸入頻率。
+                    </p>
+
+                    <p class="technique-note">
+                        特色：重點在手指敲擊與控制器的配合，
+                        而不是單純用一根手指快速點按。
+                    </p>
+                </div>
+            </article>
+
+        </div>
+
+        <div class="comparison-block">
+
+            <div class="comparison-heading">
+                <span>QUICK COMPARISON</span>
+                <h3>三種操作方式比較</h3>
             </div>
 
-            <div class="technique-copy">
-                <span class="technique-number">01</span>
-                <h3>DAS</h3>
-                <h4>Delayed Auto Shift｜延遲自動連續移動</h4>
+            <div class="comparison-table-wrap">
+                <table class="comparison-table">
+                    <thead>
+                        <tr>
+                            <th>技術</th>
+                            <th>主要操作</th>
+                            <th>核心特色</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <th>DAS</th>
+                            <td>按住方向鍵</td>
+                            <td>利用延遲後的自動連續移動</td>
+                        </tr>
+
+                        <tr>
+                            <th>Hypertapping</th>
+                            <td>快速反覆點按</td>
+                            <td>以手指點按頻率控制移動</td>
+                        </tr>
+
+                        <tr>
+                            <th>Rolling</th>
+                            <td>手指敲擊控制器</td>
+                            <td>透過連續觸發提高輸入頻率</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="strategy-section">
+
+        <div class="tech-section-heading">
+            <span>02 / GAMEPLAY STRATEGIES</span>
+            <h2>遊戲策略技巧</h2>
+            <p>PLAN THE STACK, CONTROL THE BOARD</p>
+        </div>
+
+        <div class="right-well-layout">
+
+            <div class="right-well-image">
+                <img src="images/techniques/rightwell.jpg" alt="NES Tetris 遊戲畫面與右側直井">
+            </div>
+
+            <div class="strategy-copy">
+
+                <span class="strategy-tag">NES ROTATION SYSTEM</span>
+
+                <h3>Right Well</h3>
+                <h4>為什麼 NES Tetris 通常將直井留在右側？</h4>
 
                 <p>
-                    按住左或右方向鍵時，方塊會先移動，
-                    經過一段延遲後開始連續移動。
-                    玩家可以利用這段自動移動，把方塊快速送往場地一側。
+                    在 NES Tetris 中，玩家通常會將方塊堆疊在左側，
+                    並在最右側保留一列垂直空間，形成直井（Well）。
+                    當 I 型長條方塊出現時，就能放入直井，一次消除四列，
+                    達成 Tetris。
                 </p>
-
-                <p class="technique-note">
-                    特色：以持續按住方向鍵控制移動，操作節奏相對穩定。
-                </p>
-            </div>
-        </article>
-
-        <!-- HYPERTAPPING -->
-        <article class="technique-card">
-            <div class="technique-image">
-                <img src="images/techniques/tap.jpg" alt="玩家使用快速連續按鍵的 Hypertapping 技術">
-                <span class="image-label">HYPERTAPPING</span>
-            </div>
-
-            <div class="technique-copy">
-                <span class="technique-number">02</span>
-                <h3>Hypertapping</h3>
-                <h4>高速連續點按</h4>
 
                 <p>
-                    玩家以手指快速反覆按下方向鍵，
-                    讓方塊持續向同一側移動。
-                    這種方式不依賴按住方向鍵後的自動連續移動，
-                    而是靠快速輸入達成高速移動。
+                    這樣的配置與 NES 的旋轉系統有關。
+                    NES 採用右手旋轉系統（Right-handed Rotation System），
+                    I 型方塊從橫向旋轉成直向時，位置會偏向右側。
+                    因此，將直井留在右邊，可以減少放置 I 型方塊時
+                    所需的水平移動，讓操作更加順手。
                 </p>
 
-                <p class="technique-note">
-                    特色：仰賴手指點按速度與節奏，也需要練習穩定性。
-                </p>
-            </div>
-        </article>
+                <div class="strategy-tip">
+                    小知識：Game Boy Tetris 使用相反方向的旋轉偏移，
+                    因此玩家通常會選擇在左側保留直井。
+                </div>
 
-        <!-- ROLLING -->
-        <article class="technique-card">
-            <div class="technique-image">
-                <img src="images/techniques/roll.jpg" alt="玩家以手指敲擊控制器進行 Rolling 操作">
-                <span class="image-label">ROLLING</span>
             </div>
 
-            <div class="technique-copy">
-                <span class="technique-number">03</span>
-                <h3>Rolling</h3>
-                <h4>滾動式輸入</h4>
+        </div>
 
+        <div class="strategy-grid">
+
+            <article class="strategy-card">
+                <span class="strategy-number">01 / STACKING</span>
+                <h3>Flat Stacking</h3>
+                <h4>保持平整堆疊</h4>
                 <p>
-                    玩家將手指放在控制器背面或下方，
-                    透過連續敲擊控制器，使方向鍵快速反覆觸發。
-                    這種技巧能產生很高的輸入頻率。
+                    盡量讓堆疊表面維持平順，減少突出的高柱與深凹處。
+                    平整的表面能讓不同形狀的方塊更容易放置，
+                    也能降低後續調整的難度。
                 </p>
+            </article>
 
-                <p class="technique-note">
-                    特色：重點在手指敲擊與控制器的配合，
-                    而不是單純用一根手指快速點按。
+            <article class="strategy-card">
+                <span class="strategy-number">02 / STACKING</span>
+                <h3>Avoid Holes</h3>
+                <h4>避免留下空洞</h4>
+                <p>
+                    當方塊下方留下被其他方塊遮住的空格，
+                    就可能形成難以填補的空洞。
+                    放置方塊前，應先確認下方結構，
+                    避免增加後續消除的困難。
                 </p>
-            </div>
-        </article>
+            </article>
 
-    </div>
+            <article class="strategy-card">
+                <span class="strategy-number">03 / PLANNING</span>
+                <h3>Piece Preview</h3>
+                <h4>觀察下一個方塊</h4>
+                <p>
+                    不要只注意目前正在下落的方塊。
+                    提前觀察下一個方塊，可以預先安排放置位置、
+                    調整堆疊高度，並維持原本的四消計畫。
+                </p>
+            </article>
 
+            <article class="strategy-card">
+                <span class="strategy-number">04 / ROTATION</span>
+                <h3>T-Spin</h3>
+                <h4>T 型方塊旋轉技巧</h4>
+                <p>
+                    T-Spin 是利用 T 型方塊的旋轉特性，
+                    將它轉入一般移動方式難以進入的位置。
+                    透過事先安排周圍的方塊，
+                    可以創造特殊的放置角度與消除機會。
+                </p>
+            </article>
 
-    <!-- COMPARISON -->
-    <div class="comparison-block">
+            <article class="strategy-card">
+                <span class="strategy-number">05 / CLEARING</span>
+                <h3>Tetris Setup</h3>
+                <h4>規劃四消</h4>
+                <p>
+                    透過預留直井並控制堆疊高度，
+                    等待 I 型長條方塊出現。
+                    一次消除四列不只可以獲得較高分數，
+                    也是 NES Tetris 的重要遊戲策略。
+                </p>
+            </article>
 
-        <div class="comparison-heading">
-            <span>QUICK COMPARISON</span>
-            <h3>三種操作方式比較</h3>
         </div>
 
-        <div class="comparison-table-wrap">
-            <table class="comparison-table">
-                <thead>
-                    <tr>
-                        <th>技術</th>
-                        <th>主要操作</th>
-                        <th>核心特色</th>
-                    </tr>
-                </thead>
+    </section>
 
-                <tbody>
-                    <tr>
-                        <th>DAS</th>
-                        <td>按住方向鍵</td>
-                        <td>利用延遲後的自動連續移動</td>
-                    </tr>
+    <section class="tech-ending">
 
-                    <tr>
-                        <th>Hypertapping</th>
-                        <td>快速反覆點按</td>
-                        <td>以手指點按頻率控制移動</td>
-                    </tr>
+        <span>FROM PRACTICE TO COMPETITION</span>
 
-                    <tr>
-                        <th>Rolling</th>
-                        <td>手指敲擊控制器</td>
-                        <td>透過連續觸發提高輸入頻率</td>
-                    </tr>
-                </tbody>
-            </table>
+        <h2>技巧，讓每一步操作更有目的。</h2>
+
+        <p>
+            了解操作方式與堆疊策略後，
+            接著看看這些技巧如何出現在正式競技舞台。
+        </p>
+
+        <a href="competition.html">EXPLORE COMPETITION →</a>
+
+    </section>
+
+</main>
+
+<section class="tech-references">
+
+    <div class="container">
+
+        <div class="references-heading">
+            <span>REFERENCES</span>
+            <h2>參考資料</h2>
+        </div>
+
+        <div class="references-list">
+            <a href="https://www.nestetris.com/learntetris.html" target="_blank" rel="noopener noreferrer">Learn NES Tetris</a>
+            <a href="https://harddrop.com/wiki/DAS" target="_blank" rel="noopener noreferrer">Hard Drop – DAS</a>
+            <a href="https://harddrop.com/wiki/Hypertapping" target="_blank" rel="noopener noreferrer">Hard Drop – Hypertapping</a>
+            <a href="https://harddrop.com/wiki/Delayed_Auto_Shift" target="_blank" rel="noopener noreferrer">Hard Drop – Delayed Auto Shift</a>
+            <a href="https://harddrop.com/wiki/T-Spin" target="_blank" rel="noopener noreferrer">Hard Drop – T-Spin</a>
+            <a href="https://strategywiki.org/wiki/Tetris/Rotation_systems" target="_blank" rel="noopener noreferrer">StrategyWiki – Tetris Rotation Systems</a>
+            <a href="https://tetrisinterest.com/how-to-master-nes-tetris/" target="_blank" rel="noopener noreferrer">Tetris Interest – How to Master NES Tetris</a>
         </div>
 
     </div>
 
 </section>
 
+<footer>
+    <p>CLASSIC TETRIS — BEYOND THE BLOCKS</p>
+    <a href="about.html">關於我們</a>
+    <p>© 2026 Classic Tetris Project</p>
+</footer>
 
-<!-- GAMEPLAY STRATEGIES -->
-<section class="strategy-section">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
-    <div class="tech-section-heading">
-        <span>02 / GAMEPLAY STRATEGIES</span>
-        <h2>遊戲策略技巧</h2>
-        <p>PLAN THE STACK, CONTROL THE BOARD</p>
-    </div>
-
-
-    <!-- RIGHT WELL -->
-    <div class="right-well-layout">
-
-        <div class="right-well-image">
-            <img src="images/techniques/rightwell.jpg" alt="NES Tetris 遊戲畫面與右側直井">
-        </div>
-
-        <div class="strategy-copy">
-
-            <span class="strategy-tag">NES ROTATION SYSTEM</span>
-        
-            <h3>Right Well</h3>
-            <h4>為什麼 NES Tetris 通常將直井留在右側？</h4>
-        
-            <p>
-                在 NES Tetris 中，玩家通常會將方塊堆疊在左側，
-                並在最右側保留一列垂直空間，形成直井（Well）。
-                當 I 型長條方塊出現時，就能放入直井，一次消除四列，
-                達成 Tetris。
-            </p>
-        
-            <p>
-                這樣的配置與 NES 的旋轉系統有關。
-                NES 採用右手旋轉系統（Right-handed Rotation System），
-                I 型方塊從橫向旋轉成直向時，位置會偏向右側。
-                因此，將直井留在右邊，可以減少放置 I 型方塊時
-                所需的水平移動，讓操作更加順手。
-            </p>
-        
-            <div class="strategy-tip">
-                小知識：Game Boy Tetris 使用相反方向的旋轉偏移，
-                因此玩家通常會選擇在左側保留直井。
-            </div>
-        
-        </div>
-
-    </div>
-
-
-    <!-- STRATEGY CARDS -->
-    <div class="strategy-grid">
-
-        <article class="strategy-card">
-            <span class="strategy-number">01 / STACKING</span>
-            <h3>Flat Stacking</h3>
-            <h4>保持平整堆疊</h4>
-            <p>
-                盡量讓堆疊表面維持平順，減少突出的高柱與深凹處。
-                平整的表面能讓不同形狀的方塊更容易放置，
-                也能降低後續調整的難度。
-            </p>
-        </article>
-
-
-        <article class="strategy-card">
-            <span class="strategy-number">02 / STACKING</span>
-            <h3>Avoid Holes</h3>
-            <h4>避免留下空洞</h4>
-            <p>
-                當方塊下方留下被其他方塊遮住的空格，
-                就可能形成難以填補的空洞。
-                放置方塊前，應先確認下方結構，
-                避免增加後續消除的困難。
-            </p>
-        </article>
-
-
-        <article class="strategy-card">
-            <span class="strategy-number">03 / PLANNING</span>
-            <h3>Piece Preview</h3>
-            <h4>觀察下一個方塊</h4>
-            <p>
-                不要只注意目前正在下落的方塊。
-                提前觀察下一個方塊，可以預先安排放置位置、
-                調整堆疊高度，並維持原本的四消計畫。
-            </p>
-        </article>
-
-
-        <article class="strategy-card">
-            <span class="strategy-number">04 / ROTATION</span>
-            <h3>T-Spin</h3>
-            <h4>T 型方塊旋轉技巧</h4>
-            <p>
-                T-Spin 是利用 T 型方塊的旋轉特性，
-                將它轉入一般移動方式難以進入的位置。
-                透過事先安排周圍的方塊，
-                可以創造特殊的放置角度與消除機會。
-            </p>
-        </article>
-
-
-        <article class="strategy-card">
-            <span class="strategy-number">05 / CLEARING</span>
-            <h3>Tetris Setup</h3>
-            <h4>規劃四消</h4>
-            <p>
-                透過預留直井並控制堆疊高度，
-                等待 I 型長條方塊出現。
-                一次消除四列不只可以獲得較高分數，
-                也是 NES Tetris 的重要遊戲策略。
-            </p>
-        </article>
-
-    </div>
-
-</section>
-
-
-<!-- ENDING -->
-<section class="tech-ending">
-
-    <span>FROM PRACTICE TO COMPETITION</span>
-
-    <h2>技巧，讓每一步操作更有目的。</h2>
-
-    <p>
-        了解操作方式與堆疊策略後，
-        接著看看這些技巧如何出現在正式競技舞台。
-    </p>
-
-    <a href="competition.html">EXPLORE COMPETITION →</a>
-
-</section>
-```
-
-\</main>
-
-\<!-- REFERENCES -->
-
-\<section class="tech-references">
-
-```
-<div class="container">
-
-    <div class="references-heading">
-        <span>REFERENCES</span>
-        <h2>參考資料</h2>
-    </div>
-
-    <div class="references-list">
-        <a href="https://www.nestetris.com/learntetris.html" target="_blank" rel="noopener noreferrer">Learn NES Tetris</a>
-        <a href="https://harddrop.com/wiki/DAS" target="_blank" rel="noopener noreferrer">Hard Drop – DAS</a>
-        <a href="https://harddrop.com/wiki/Hypertapping" target="_blank" rel="noopener noreferrer">Hard Drop – Hypertapping</a>
-        <a href="https://harddrop.com/wiki/Delayed_Auto_Shift" target="_blank" rel="noopener noreferrer">Hard Drop – Delayed Auto Shift</a>
-        <a href="https://harddrop.com/wiki/T-Spin" target="_blank" rel="noopener noreferrer">Hard Drop – T-Spin</a>
-        <a href="https://strategywiki.org/wiki/Tetris/Rotation_systems" target="_blank" rel="noopener noreferrer"> StrategyWiki – Tetris Rotation Systems </a>
-        <a href="https://tetrisinterest.com/how-to-master-nes-tetris/" target="_blank" rel="noopener noreferrer"> Tetris Interest – How to Master NES Tetris </a>
-    </div>
-
-</div>
-```
-
-\</section>
-
-\<footer>
-&#x20;   \<p>CLASSIC TETRIS — BEYOND THE BLOCKS\</p>
-&#x20;   \<a href="about.html">關於我們\</a>
-&#x20;   \<p>© 2026 Classic Tetris Project\</p>
-\</footer>
-
-\<script src="[https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js](https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js)">\</script>
-
-\</body>
-\</html>
+</body>
+</html>
