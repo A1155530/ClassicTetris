@@ -1,90 +1,132 @@
-const pieceShapes = {
-    i: [
-        [[0, 2], [1, 2], [2, 2], [3, 2]],
-        [[2, 0], [2, 1], [2, 2], [2, 3]],
-        [[0, 1], [1, 1], [2, 1], [3, 1]],
-        [[1, 0], [1, 1], [1, 2], [1, 3]]
-    ],
+const orientations = {
 
-    o: [
-        [[1, 1], [2, 1], [1, 2], [2, 2]]
-    ],
+    0: [[-1, 0], [0, 0], [1, 0], [0, -1]],
+    1: [[0, -1], [0, 0], [1, 0], [0, 1]],
+    2: [[-1, 0], [0, 0], [1, 0], [0, 1]],
+    3: [[0, -1], [-1, 0], [0, 0], [0, 1]],
 
-    t: [
-        [[1, 0], [0, 1], [1, 1], [2, 1]],
-        [[1, 0], [1, 1], [2, 1], [1, 2]],
-        [[0, 1], [1, 1], [2, 1], [1, 2]],
-        [[1, 0], [0, 1], [1, 1], [1, 2]]
-    ],
+    4: [[0, -1], [0, 0], [-1, 1], [0, 1]],
+    5: [[-1, -1], [-1, 0], [0, 0], [1, 0]],
+    6: [[0, -1], [1, -1], [0, 0], [0, 1]],
+    7: [[-1, 0], [0, 0], [1, 0], [1, 1]],
 
-    s: [
-        [[1, 0], [2, 0], [0, 1], [1, 1]],
-        [[1, 0], [1, 1], [2, 1], [2, 2]],
-        [[1, 1], [2, 1], [0, 2], [1, 2]],
-        [[0, 0], [0, 1], [1, 1], [1, 2]]
-    ],
+    8: [[-1, 0], [0, 0], [0, 1], [1, 1]],
+    9: [[1, -1], [0, 0], [1, 0], [0, 1]],
 
-    z: [
-        [[0, 0], [1, 0], [1, 1], [2, 1]],
-        [[2, 0], [1, 1], [2, 1], [1, 2]],
-        [[0, 1], [1, 1], [1, 2], [2, 2]],
-        [[1, 0], [0, 1], [1, 1], [0, 2]]
-    ],
+    10: [[0, 0], [1, 0], [0, 1], [1, 1]],
 
-    j: [
-        [[0, 0], [0, 1], [1, 1], [2, 1]],
-        [[1, 0], [2, 0], [1, 1], [1, 2]],
-        [[0, 1], [1, 1], [2, 1], [2, 2]],
-        [[1, 0], [1, 1], [0, 2], [1, 2]]
-    ],
+    11: [[0, 0], [1, 0], [-1, 1], [0, 1]],
+    12: [[0, -1], [0, 0], [1, 0], [1, 1]],
 
-    l: [
-        [[2, 0], [0, 1], [1, 1], [2, 1]],
-        [[1, 0], [1, 1], [1, 2], [2, 2]],
-        [[0, 1], [1, 1], [2, 1], [0, 2]],
-        [[0, 0], [1, 0], [1, 1], [1, 2]]
-    ]
+    13: [[0, -1], [0, 0], [0, 1], [1, 1]],
+    14: [[-1, 0], [0, 0], [1, 0], [-1, 1]],
+    15: [[-1, -1], [0, -1], [0, 0], [0, 1]],
+    16: [[1, -1], [-1, 0], [0, 0], [1, 0]],
+
+    17: [[0, -2], [0, -1], [0, 0], [0, 1]],
+    18: [[-2, 0], [-1, 0], [0, 0], [1, 0]]
+
 };
 
-document.querySelectorAll(".piece-wrapper").forEach(wrapper => {
+const rotationMap = {
 
-    const type = wrapper.dataset.piece;
+    0: 1, 1: 2, 2: 3, 3: 0,
+    4: 5, 5: 6, 6: 7, 7: 4,
+    8: 9, 9: 8,
+    10: 10,
+    11: 12, 12: 11,
+    13: 14, 14: 15, 15: 16, 16: 13,
+    17: 18, 18: 17
+
+};
+
+const initialStates = {
+
+    "piece-i": 18,
+    "piece-o": 10,
+    "piece-t": 2,
+    "piece-s": 11,
+    "piece-z": 8,
+    "piece-j": 7,
+    "piece-l": 14
+
+};
+
+function renderPiece(piece, state) {
+
+    const blocks = Array.from(
+        piece.querySelectorAll("span")
+    );
+
+    const type = Object.keys(initialStates).find(
+        name => piece.classList.contains(name)
+    );
+
+    if (!type || blocks.length !== 4) return;
+
+    const coordinates = orientations[state];
+
+    const pivot = {
+        row: 3,
+        col: 3
+    };
+
+    if (!coordinates) return;
+
+    const positions = coordinates.map(([x, y]) => ({
+        row: pivot.row + y,
+        col: pivot.col + x
+    }));
+
+    const valid = positions.every(pos =>
+        pos.row >= 1 &&
+        pos.row <= 5 &&
+        pos.col >= 1 &&
+        pos.col <= 5
+    );
+
+    const uniquePositions = new Set(
+        positions.map(pos => `${pos.row},${pos.col}`)
+    );
+
+    if (!valid || uniquePositions.size !== 4) return;
+
+    positions.forEach((pos, index) => {
+
+        blocks[index].style.gridRowStart = pos.row;
+        blocks[index].style.gridColumnStart = pos.col;
+
+    });
+
+}
+
+document.querySelectorAll(
+    ".tetromino-card .piece-wrapper"
+).forEach(wrapper => {
+
     const piece = wrapper.querySelector(".piece");
 
-    let rotation = 0;
+    if (!piece) return;
 
-    const renderPiece = () => {
+    const type = Object.keys(initialStates).find(
+        name => piece.classList.contains(name)
+    );
 
-        const cells = pieceShapes[type][rotation];
+    if (!type) return;
 
-        piece.innerHTML = "";
+    let currentState = initialStates[type];
 
-        for (let i = 0; i < 25; i++) {
+    renderPiece(piece, currentState);
 
-            const cell = document.createElement("span");
+    function rotatePiece() {
 
-            const row = Math.floor(i / 5);
-            const col = i % 5;
+        if (type === "piece-o") return;
 
-            if (cells.some(([x, y]) => x === col && y === row)) {
-                cell.style.gridColumn = col + 1;
-                cell.style.gridRow = row + 1;
-            } else {
-                cell.style.visibility = "hidden";
-            }
+        currentState = rotationMap[currentState];
 
-            piece.appendChild(cell);
-        }
-    };
+        renderPiece(piece, currentState);
 
-    const rotatePiece = () => {
-
-        if (type === "o") return;
-
-        rotation = (rotation + 1) % pieceShapes[type].length;
-
-        renderPiece();
-    };
+    }
 
     wrapper.addEventListener("click", rotatePiece);
 
@@ -93,12 +135,13 @@ document.querySelectorAll(".piece-wrapper").forEach(wrapper => {
         if (event.key === "Enter" || event.key === " ") {
 
             event.preventDefault();
+
             rotatePiece();
 
         }
 
     });
 
-    renderPiece();
-
 });
+
+console.log("Gameplay NRS rotation initialized!");
