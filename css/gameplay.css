@@ -215,8 +215,6 @@
     grid-template-columns: repeat(5, 1fr);
     grid-template-rows: repeat(5, 1fr);
     gap: 3px;
-
-    transition: transform 0.3s ease;
 }
 
 .piece span {
