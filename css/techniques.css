@@ -254,6 +254,33 @@
 .comparison-table tbody th {
     color: var(--tech-text);
 }
+.comparison-table-wrap {
+    overflow-x: auto;
+    scrollbar-width: thin;
+    scrollbar-color: #38BDF8 #1B263B;
+}
+
+.comparison-table-wrap::-webkit-scrollbar {
+    height: 7px;
+}
+
+.comparison-table-wrap::-webkit-scrollbar-track {
+    background: #1B263B;
+    border-radius: 10px;
+}
+
+.comparison-table-wrap::-webkit-scrollbar-thumb {
+    background: #38BDF8;
+    border-radius: 10px;
+}
+
+.comparison-table-wrap::-webkit-scrollbar-thumb:hover {
+    background: #A78BFA;
+}
+
+.comparison-table-wrap::-webkit-scrollbar-button {
+    display: none;
+}
 
 
 /* GAMEPLAY STRATEGIES */
